@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question bank · Anatomy</title>
+<meta name="description" content="Auto-corrected MCQ bank over the head and neck handout.">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+<a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5.4" rx="6.2" ry="2.4"/><ellipse cx="12" cy="11.4" rx="6.2" ry="2.4"/><path d="M5.8 17.4c0 1.3 2.8 2.4 6.2 2.4s6.2-1.1 6.2-2.4"/><path d="M5.8 5.4v12M18.2 5.4v12"/></svg></span><span>Anatomy<small>Head &amp; neck</small></span></a>
+<button class="burger" aria-label="Menu" onclick="document.querySelector('.top nav').classList.toggle('open')">Menu</button>
+<nav><a href="index.html">Chapters</a><a href="bank.html" class="on">Question bank</a><a href="search.html">Search</a><a href="glossary.html">Glossary</a></nav>
+</div></header>
+<main><div class="wrap">
+<header class="chead" style="border-bottom:0;padding-bottom:6px">
+<div class="cnum">Question bank · 394 questions</div>
+<h1>Test yourself</h1>
+<div class="csub">Multiple choice, corrected as you answer, with the reason each answer is right and the chapter it comes from.</div>
+</header>
+<div class="bankbar">
+<select id="chSel"><option value="all">All chapters</option><option value="1">1 · Cervical fascia (26)</option><option value="2">2 · Posterior triangle of the neck (31)</option><option value="3">3 · Root of the neck (35)</option><option value="4">4 · Prevertebral muscles (8)</option><option value="5">5 · Anterior triangle of the neck (30)</option><option value="6">6 · Submandibular region (32)</option><option value="7">7 · Thyroid gland and trachea (30)</option><option value="8">8 · Great vessels of the neck (34)</option><option value="9">9 · Cranial nerves (42)</option><option value="10">10 · Oral cavity (26)</option><option value="11">11 · Soft palate and pharynx (37)</option><option value="17">17 · Development of the head and neck (30)</option><option value="18">18 · Development of the face (33)</option></select>
+<select id="modeSel"><option value="practice">Practice · see the answer</option><option value="exam">Exam · 20 random, no answers until the end</option></select>
+<button class="btn btn-primary btn-sm" id="startBtn">Start</button>
+</div>
+<div class="qwrap">
+<div id="qcard" class="qcard"></div>
+<aside class="side">
+<div class="panel"><div class="t">This session</div><div class="bignum" id="sScore">0<small> / 0</small></div><div class="bar"><i id="sBar" style="width:0%"></i></div><div class="score" style="margin-top:10px" id="sNote">No answers yet.</div></div>
+<div class="panel"><div class="t">Jump to a chapter</div><div class="chlist" id="chList"></div></div>
+</aside>
+</div>
+</div></main>
+<footer class="site"><div class="wrap">
+<span>Built from the head and neck handout. Wording kept as the handout has it; explanations and questions are written for revision.</span>
+<span class="mono">ANATOMY · HEAD &amp; NECK</span></div></footer>
+<script src="assets/js/bankdata.js"></script><script src="assets/js/app.js"></script>
+</body></html>
