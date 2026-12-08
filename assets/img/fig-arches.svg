@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="410" viewBox="0 0 340 410" role="img" aria-label="Schematic of the pharyngeal arches, clefts and pouches">
+<style>
+ text{font-family:Inter,system-ui,sans-serif;fill:#121a1f}
+ .hd{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;fill:#0e6a5e}
+ .l{font-size:13px}
+ .s{font-size:11px;fill:#63727b}
+ .n{font-size:12px;font-weight:700;fill:#fff}
+</style>
+<text class="hd" x="16" y="26">Pharyngeal arches</text>
+<rect x="152" y="44" width="36" height="300" rx="10" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/>
+<text class="s" x="170" y="364" text-anchor="middle">pharynx</text>
+<rect x="76" y="50" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="108" y="68" text-anchor="middle" fill="#0e6a5e">1</text>
+<rect x="196" y="50" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="228" y="68" text-anchor="middle" fill="#0e6a5e">1</text>
+<text class="l" x="272" y="68">V</text>
+<rect x="76" y="100" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="108" y="118" text-anchor="middle" fill="#0e6a5e">2</text>
+<rect x="196" y="100" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="228" y="118" text-anchor="middle" fill="#0e6a5e">2</text>
+<text class="l" x="272" y="118">VII</text>
+<rect x="76" y="150" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="108" y="168" text-anchor="middle" fill="#0e6a5e">3</text>
+<rect x="196" y="150" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="228" y="168" text-anchor="middle" fill="#0e6a5e">3</text>
+<text class="l" x="272" y="168">IX</text>
+<rect x="76" y="200" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="108" y="218" text-anchor="middle" fill="#0e6a5e">4</text>
+<rect x="196" y="200" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="228" y="218" text-anchor="middle" fill="#0e6a5e">4</text>
+<text class="l" x="272" y="218">X</text>
+<rect x="76" y="250" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="108" y="268" text-anchor="middle" fill="#0e6a5e">5</text>
+<rect x="196" y="250" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="228" y="268" text-anchor="middle" fill="#0e6a5e">5</text>
+<text class="l" x="272" y="268">-</text>
+<rect x="76" y="300" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="108" y="318" text-anchor="middle" fill="#0e6a5e">6</text>
+<rect x="196" y="300" width="64" height="26" rx="6" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.2"/><text class="n" x="228" y="318" text-anchor="middle" fill="#0e6a5e">6</text>
+<text class="l" x="272" y="318">X</text>
+<text class="s" x="266" y="34">nerve</text>
+<text class="s" x="64" y="92" text-anchor="end">cleft 1</text>
+<path d="M68 76 l 8 8 l -8 8" stroke="#9a5417" stroke-width="1.2" fill="none"/>
+<text class="s" x="64" y="142" text-anchor="end">cleft 2</text>
+<path d="M68 126 l 8 8 l -8 8" stroke="#9a5417" stroke-width="1.2" fill="none"/>
+<text class="s" x="64" y="192" text-anchor="end">cleft 3</text>
+<path d="M68 176 l 8 8 l -8 8" stroke="#9a5417" stroke-width="1.2" fill="none"/>
+<text class="s" x="64" y="242" text-anchor="end">cleft 4</text>
+<path d="M68 226 l 8 8 l -8 8" stroke="#9a5417" stroke-width="1.2" fill="none"/>
+<text class="s" x="16" y="392">Clefts ectoderm, pouches endoderm.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="316" viewBox="0 0 340 316" role="img" aria-label="Schematic of the five facial prominences around the stomodeum">
+<style>
+ text{font-family:Inter,system-ui,sans-serif;fill:#121a1f}
+ .hd{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;fill:#0e6a5e}
+ .l{font-size:13px}
+ .m{font-size:11.5px}
+ .s{font-size:10.5px;fill:#63727b}
+</style>
+<text class="hd" x="16" y="26">Five prominences, one stomodeum</text>
+<rect x="110" y="40" width="120" height="110" rx="14" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.4"/>
+<text class="l" x="170" y="60" text-anchor="middle">fronto-nasal</text>
+<ellipse cx="148" cy="106" rx="12" ry="16" fill="#fff" stroke="#0e6a5e" stroke-width="1.3"/>
+<ellipse cx="192" cy="106" rx="12" ry="16" fill="#fff" stroke="#0e6a5e" stroke-width="1.3"/>
+<text class="s" x="148" y="110" text-anchor="middle">pit</text><text class="s" x="192" y="110" text-anchor="middle">pit</text>
+<text class="s" x="170" y="140" text-anchor="middle">medial folds merge</text>
+<rect x="40" y="170" width="70" height="50" rx="10" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<text class="m" x="75" y="200" text-anchor="middle">maxillary</text>
+<rect x="230" y="170" width="70" height="50" rx="10" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<text class="m" x="265" y="200" text-anchor="middle">maxillary</text>
+<ellipse cx="170" cy="196" rx="44" ry="20" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/>
+<text class="m" x="170" y="200" text-anchor="middle">stomodeum</text>
+<rect x="60" y="246" width="100" height="48" rx="10" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<text class="m" x="110" y="275" text-anchor="middle">mandibular</text>
+<rect x="180" y="246" width="100" height="48" rx="10" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<text class="m" x="230" y="275" text-anchor="middle">mandibular</text>
+<path d="M112 184 L132 190" stroke="#63727b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M228 184 L208 190" stroke="#63727b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+</svg>

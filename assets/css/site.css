@@ -285,6 +285,11 @@ td:first-child{font-weight:500;color:var(--ink)}
 .fig figcaption{font-family:var(--sans);font-size:.78rem;color:var(--muted);padding:10px 14px;border-top:1px solid var(--line)}
 
 /* grid children must be allowed to shrink so wide tables scroll inside their box */
+.fig{margin:28px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow)}
+.fig img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+.fig figcaption{margin-top:12px;font-family:var(--sans);font-size:.82rem;line-height:1.5;color:var(--ink-2)}
+.fig .credit{display:block;margin-top:6px;font-size:.74rem;color:var(--muted)}
+.fig .credit a{color:var(--teal-2)}
 .layout>*,.qwrap>*{min-width:0}
 .prose,.qcard{min-width:0}
 .tablewrap{max-width:100%}

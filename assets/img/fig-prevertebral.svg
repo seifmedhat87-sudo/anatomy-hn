@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="360" viewBox="0 0 340 360" role="img" aria-label="Schematic of the four prevertebral muscles">
+<style>
+ text{font-family:Inter,system-ui,sans-serif;fill:#121a1f}
+ .hd{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;fill:#0e6a5e}
+ .l{font-size:12px}
+ .s{font-size:11.5px;fill:#63727b}
+ .m{font-size:11.5px}
+</style>
+<text class="hd" x="16" y="26">Prevertebral muscles</text>
+<rect x="20" y="48" width="54" height="44" rx="6" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/><text class="s" x="47" y="75" text-anchor="middle">C1</text>
+<rect x="20" y="100" width="54" height="44" rx="6" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/><text class="s" x="47" y="127" text-anchor="middle">C2</text>
+<rect x="20" y="152" width="54" height="44" rx="6" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/><text class="s" x="47" y="179" text-anchor="middle">C3</text>
+<rect x="20" y="204" width="54" height="44" rx="6" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/><text class="s" x="47" y="231" text-anchor="middle">C4</text>
+<rect x="20" y="256" width="54" height="44" rx="6" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/><text class="s" x="47" y="283" text-anchor="middle">C5</text>
+<rect x="86" y="48" width="54" height="56" rx="8" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.4"/>
+<text class="m" x="113" y="70" text-anchor="middle">longus</text><text class="m" x="113" y="86" text-anchor="middle">capitis</text>
+<rect x="86" y="112" width="54" height="188" rx="8" fill="#e8f2ef" stroke="#0e6a5e" stroke-width="1.4"/>
+<text class="m" x="113" y="200" text-anchor="middle">longus</text><text class="m" x="113" y="216" text-anchor="middle">colli</text>
+<rect x="152" y="48" width="56" height="44" rx="6" fill="#ffffff" stroke="#d3cec2" stroke-width="1.2"/>
+<text class="m" x="180" y="66" text-anchor="middle">rectus</text><text class="m" x="180" y="82" text-anchor="middle">cap. ant.</text>
+<rect x="152" y="100" width="56" height="44" rx="6" fill="#ffffff" stroke="#d3cec2" stroke-width="1.2"/>
+<text class="m" x="180" y="118" text-anchor="middle">rectus</text><text class="m" x="180" y="134" text-anchor="middle">cap. lat.</text>
+<text class="m" x="220" y="74">flexes the head</text>
+<text class="m" x="220" y="122">bends the head</text>
+<text class="m" x="220" y="138">to the same side</text>
+<text class="m" x="220" y="192">flexes the neck</text>
+<text class="m" x="220" y="208">forwards, in three</text>
+<text class="m" x="220" y="224">parts: upper,</text>
+<text class="m" x="220" y="240">oblique, vertical,</text>
+<text class="m" x="220" y="256">lower oblique</text>
+<text class="s" x="16" y="336">All four: ventral rami of the cervical nerves.</text>
+</svg>

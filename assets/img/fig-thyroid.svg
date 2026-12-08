@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="372" viewBox="0 0 340 372" role="img" aria-label="Schematic of the thyroid gland with its arteries and the related laryngeal nerves">
+<style>
+ text{font-family:Inter,system-ui,sans-serif;fill:#121a1f}
+ .hd{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;fill:#0e6a5e}
+ .s{font-size:11px;fill:#63727b}
+ .m{font-size:11.5px}
+</style>
+<text class="hd" x="16" y="22">Thyroid: arteries and nerves</text>
+<rect x="148" y="100" width="52" height="220" rx="8" fill="#f4f2ec" stroke="#8d979d" stroke-width="1.2"/>
+<path d="M148 124 L200 124 M148 156 L200 156 M148 188 L200 188 M148 252 L200 252 M148 284 L200 284" stroke="#d3cec2" stroke-width="1"/>
+<text class="s" x="174" y="306" text-anchor="middle">trachea</text>
+<path d="M88 134 q -12 70 4 112 q 30 12 44 2 l 0 -122 q -30 -10 -48 8 Z" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<path d="M260 134 q 12 70 -4 112 q -30 12 -44 2 l 0 -122 q 30 -10 48 8 Z" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<rect x="136" y="200" width="76" height="40" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<text class="m" x="174" y="220" text-anchor="middle">isthmus</text><text class="s" x="174" y="234" text-anchor="middle" style="font-size:10.5px">rings 2-4</text>
+<text class="s" x="112" y="272" text-anchor="middle">lobe</text><text class="s" x="236" y="272" text-anchor="middle">lobe</text>
+<path d="M118 62 L118 134" stroke="#a32c1e" stroke-width="1.8" fill="none"/>
+<path d="M230 62 L230 134" stroke="#a32c1e" stroke-width="1.8" fill="none"/>
+<text class="m" x="110" y="44" text-anchor="end">superior thyroid a.</text>
+<text class="m" x="226" y="44">superior thyroid a.</text>
+<path d="M136 62 L136 130" stroke="#63727b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<text class="s" x="174" y="58" text-anchor="middle">external laryngeal n.</text>
+<path d="M24 296 L112 252" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<path d="M316 296 L236 252" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<text class="m" x="16" y="326">inferior thyroid a.</text>
+<text class="m" x="324" y="326" text-anchor="end">inferior thyroid a.</text>
+<path d="M142 240 L142 330" stroke="#63727b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M206 240 L206 330" stroke="#63727b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<text class="m" x="174" y="352" text-anchor="middle">recurrent laryngeal n.</text>
+</svg>

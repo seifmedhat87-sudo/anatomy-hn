@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="500" viewBox="0 0 340 500" role="img" aria-label="Schematic: the parts of the subclavian artery and their branches">
+<style>
+ text{font-family:Inter,system-ui,sans-serif;fill:#121a1f}
+ .hd{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;fill:#0e6a5e}
+ .leg{font-size:15px}
+ .n{font-size:11px;font-weight:700;fill:#fff}
+ .chip{fill:#0e6a5e}
+ .edge{font-size:11.5px;fill:#63727b}
+ .mus{font-size:10.5px;fill:#9a5417}
+</style>
+<text class="hd" x="16" y="26">Subclavian artery</text>
+<path class="warm" d="M188 168 L224 156 L240 268 L204 280 Z" fill="#fbf0e0" stroke="#9a5417" stroke-width="1.2"/>
+<text class="mus" x="214" y="218" text-anchor="middle" transform="rotate(82 214 218)">scalenus anterior</text>
+<path d="M20 250 C 80 246, 140 216, 200 200 L 300 176" fill="none" stroke="#a32c1e" stroke-width="2.4"/>
+<path d="M20 320 L 300 300" fill="none" stroke="#0e6a5e" stroke-width="2.2" opacity=".85"/>
+<path d="M60 246 L60 170" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<path d="M110 228 L110 150" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<path d="M160 212 L160 140" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<path d="M222 195 L222 112" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<path d="M286 180 L286 112" stroke="#a32c1e" stroke-width="1.6" fill="none"/>
+<circle class="chip" cx="60" cy="160" r="9"/><text class="n" x="60" y="164" text-anchor="middle">1</text>
+<circle class="chip" cx="110" cy="140" r="9"/><text class="n" x="110" y="144" text-anchor="middle">2</text>
+<circle class="chip" cx="160" cy="130" r="9"/><text class="n" x="160" y="134" text-anchor="middle">3</text>
+<circle class="chip" cx="222" cy="102" r="9"/><text class="n" x="222" y="106" text-anchor="middle">4</text>
+<circle class="chip" cx="286" cy="102" r="9"/><text class="n" x="286" y="106" text-anchor="middle">5</text>
+<text class="edge" x="20" y="274">from arch</text>
+<text class="edge" x="302" y="206" text-anchor="end">to axilla</text>
+<text class="edge" x="20" y="344">subclavian vein, in front of the muscle</text>
+<circle class="chip" cx="26" cy="377" r="8"/><text class="n" x="26" y="381" text-anchor="middle">1</text>
+<text class="leg" x="44" y="382">Vertebral, first part</text>
+<circle class="chip" cx="26" cy="403" r="8"/><text class="n" x="26" y="407" text-anchor="middle">2</text>
+<text class="leg" x="44" y="408">Internal thoracic, first part</text>
+<circle class="chip" cx="26" cy="429" r="8"/><text class="n" x="26" y="433" text-anchor="middle">3</text>
+<text class="leg" x="44" y="434">Thyrocervical trunk, first part</text>
+<circle class="chip" cx="26" cy="455" r="8"/><text class="n" x="26" y="459" text-anchor="middle">4</text>
+<text class="leg" x="44" y="460">Costocervical trunk, second part</text>
+<circle class="chip" cx="26" cy="481" r="8"/><text class="n" x="26" y="485" text-anchor="middle">5</text>
+<text class="leg" x="44" y="486">Dorsal scapular, third part</text>
+</svg>
