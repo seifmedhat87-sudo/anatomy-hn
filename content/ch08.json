@@ -1,0 +1,374 @@
+{
+ "num": 8,
+ "title": "Great vessels of the neck",
+ "pages": "164-170",
+ "ilos": [
+  "Describe the beginning, termination, relations and branches of the carotid arteries (common, internal and external).",
+  "Describe the surface markings of the carotid arteries.",
+  "Describe the formation, termination, tributaries & relations of internal jugular vein.",
+  "Common Carotid Artery (CCA)"
+ ],
+ "blocks": [
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "",
+   "items": [
+    "Right artery: Arises in the neck from the brachiocephalic artery behind the right sternoclavicular joint.",
+    "Left artery: Arises in the thorax from the arch of the aorta, behind manubrium."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Course and termination",
+   "value": "It ascends inside carotid sheath medial to vagus nerve & internal jugular vein & ends at upper border of thyroid cartilage (at disc between C3 & C4 vertebrae) by dividing into external carotid artery (E.C.A.) and internal carotid artery (I.C.A.)."
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": "(same as carotid sheath relations p.3)"
+  },
+  {
+   "t": "kv",
+   "term": "Surface anatomy of the carotid arteries",
+   "value": "A line drawn from the sternoclavicular joint to a point midway between the angle of mandible and the mastoid process. This line represents CCA and ICA and a point in this line corresponding to the upper border of thyroid cartilage is the junction between them. External Carotid Artery (E.C.A.)"
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It arises from CCA at upper border of thyroid cartilage (at disc between C3 and C4 vertebrae)."
+  },
+  {
+   "t": "kv",
+   "term": "Course and termination",
+   "value": "It ascends anteromedial to internal carotid artery outside carotid sheath & ends behind the neck of mandible, within substance of parotid gland by dividing into: superficial temporal & maxillary arteries."
+  },
+  {
+   "t": "kv",
+   "term": "Branches of external carotid artery",
+   "value": "",
+   "items": [
+    "Three from the anterior aspect: Superior thyroid, lingual and facial arteries.",
+    "Two from the posterior aspect: Occipital and posterior auricular arteries.",
+    "One from the medial (deep) aspect: Ascending pharyngeal artery.",
+    "Two terminal branches: maxillary & superficial temporal arteries."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Relations of E.C.A"
+  },
+  {
+   "t": "p",
+   "text": "A- Superficial relations (3 muscles, 2 veins, one nerve, one gland):"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Three muscles: Sternomastoid, posterior belly of digastric and stylohyoid muscles.",
+    "Two veins: Lingual and common facial veins.",
+    "One nerve: Hypoglossal nerve.",
+    "Parotid gland: With the retromandibular vein inside the gland."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "."
+  },
+  {
+   "t": "p",
+   "text": "B- Deep relations of E.C.A.:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Deep part of parotid gland.",
+    "Two muscles attached to styloid process:",
+    "Styloglossus muscle",
+    "Stylopharyngeus muscle",
+    "Glossopharyngeal nerve",
+    "Pharyngeal branch of vagus",
+    "I.C.A.",
+    "Constrictor muscles of pharynx N.B.: Structures 1, 2, 3, 4 deep to E.C.A., superficial to I.C.A. or between E.C.A. and I.C.A."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Superficial relations of ECA Deep relations of ECA"
+  },
+  {
+   "t": "h",
+   "text": "Facial Artery"
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It arises from the anterior surface of external carotid artery immediately above the lingual artery (above the greater horn of hyoid bone)."
+  },
+  {
+   "t": "kv",
+   "term": "Parts and Course",
+   "value": "It has 2 parts: cervical part in neck & facial part in the face (see Anatomy of Head)."
+  },
+  {
+   "t": "kv",
+   "term": "Cervical part",
+   "value": "From its origin, it ascends upwards on side of pharynx (middle & superior constrictor muscles) where the superior constrictor muscle separates it from tonsil. It then passes deep to posterior belly of digastric muscle to enter digastric triangle where it passes along posterior border of submandibular gland grooving it. Deep to mandible, the facial artery runs downwards & forwards between medial pterygoid muscle laterally & the gland medially to reach the lower border of mandible. It then hooks round it to enter the face at the antero-inferior angle of masseter muscle to become the facial part in the face."
+  },
+  {
+   "t": "kv",
+   "term": "Branches of the cervical part",
+   "value": "",
+   "items": [
+    "Tonsillar artery: The main artery of the tonsil pierces the superior constrictor muscle to reach and supply the tonsil.",
+    "Ascending palatine: It ascends on the pharynx (supplying it) to enter the gap above the superior constrictor muscle to reach and supplies the soft palate and palatine tonsil.",
+    "Glandular: To the submandibular gland and nearby muscles and skin.",
+    "Submental: The largest branch passes along the lower border of the mandible to the submental triangle. It accompanies the nerve to mylohyoid and supplies the surrounding muscles. It anastomoses with sublingual, mylohoid, inferior labial and mental arteries."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Lingual Artery"
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It arises from ECA opposite tip of greater horn of hyoid bone. It may arise from common stem with facial artery. The course of lingual artery is divided into 3 parts by hyoglossus muscle:"
+  },
+  {
+   "t": "kv",
+   "term": "A- 1st part",
+   "value": "From ECA till posterior border of hyoglossus muscle. It is either convex upwards or make an S-shaped loop lying on middle constrictor of pharynx & crossed superficially by hypoglossal nerve. It gives suprahyoid artery which passes forwards on lateral surface of hyoglossus along upper border of hyoid bone. It anastomoses with the opposite artery."
+  },
+  {
+   "t": "kv",
+   "term": "B- 2nd part",
+   "value": "It passes forwards deep to hyoglossus giving 2 dorsal lingual arteries which supply the posterior part of the tongue and end in the palatine tonsil supplying it."
+  },
+  {
+   "t": "kv",
+   "term": "C- 3rd part",
+   "value": "Ascends along anterior border of hyoglossus, lying on genioglossus, crossed by lingual nerve & submandibular duct. It gives sublingual artery to sublingual gland then it ends as deep artery of tongue to supply its anterior part. It enters the tongue about its middle & runs forward towards its tip. It is a tortuous artery separated from mucosa of lower surface of tongue by deep vein of tongue. At tip of tongue, the lingual arteries of both sides anastomose together."
+  },
+  {
+   "t": "kv",
+   "term": "Sublingual artery",
+   "value": "It arises from 3 part of lingual artery, it supplies sublingual gland, mylohyoid muscle, buccal & gingival mucosa. It gives branch which pierces mylohyoid muscle to anastomose with the submental artery."
+  },
+  {
+   "t": "h",
+   "text": "Geniog"
+  },
+  {
+   "t": "p",
+   "text": "loss"
+  },
+  {
+   "t": "h",
+   "text": "Occipital Artery"
+  },
+  {
+   "t": "p",
+   "text": "It arises from the posterior aspect of external carotid artery opposite the origin of facial artery. It passes upwards and backwards along the lower border of posterior belly of digastric then deep to mastoid process. It crosses the apex of the posterior triangle to reach and supply the posterior part of the scalp."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Two sternomastoid branches: To sternomastoid muscle.",
+    "Mastoid branch: Passes in the mastoid foramen to supply mastoid air cells.",
+    "Auricular branch: Supplies the back of the auricle of the ear.",
+    "Muscular branches: To digastric and stylohyoid muscles.",
+    "Stylomastoid artery (in 60% of cases): It enters the stylomastoid foramen to supply the middle ear by posterior tympanic artery."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Posterior Auricular Artery"
+  },
+  {
+   "t": "p",
+   "text": "It arises from the posterior aspect of external carotid artery above the posterior belly of digastric muscle, runs along its upper border and then curves upwards behind the auricle to supply:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Auricular branches: To posterior surface of the auricle of the ear.",
+    "Occipital branch: To the scalp above and behind the auricle.",
+    "Stylomastoid artery (in 40% of cases): It supplies the middle ear."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Ascending Pharyngeal Artery"
+  },
+  {
+   "t": "kv",
+   "term": "Course",
+   "value": "It arises from the medial aspect of external carotid artery near its origin and ascends on the side of the pharynx deep to internal carotid artery to reach the base of the skull. It is the smallest branch of the external carotid artery."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "Pharyngeal branches: To the pharynx, soft palate and tonsil."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Inferior tympanic artery: Accompanies the tympanic branch of the glosso-pharyngeal nerve to supply the tympanic cavity.",
+    "Meningeal branches: To the dura mater of posterior cranial fossa."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Internal Carotid Artery (I.C.A.) Arises from CCA opposite upper border of thyroid cartilage & ends at base of brain by dividing into anterior & middle cerebral arteries. At its beginning it shows a dilatation called the carotid sinus."
+  },
+  {
+   "t": "kv",
+   "term": "It has 4 parts",
+   "value": "(Cervical-Petrous-Cavernous-Cerebral)"
+  },
+  {
+   "t": "kv",
+   "term": "A- Cervical part",
+   "value": "It lies in the neck, inside carotid sheath, medial to vagus nerve & IJV."
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": "",
+   "items": [
+    "Superficial relations: ECA with all structures lying superficial & deep to it.",
+    "Deep & medial relations: Superior laryngeal nerve, sympathetic chain, ascending pharyngeal artery & wall of the pharynx.",
+    "At the base of the skull: ICA lies anterior to IJV with lower 4 cranial nerves in between."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "It has no branches in the neck."
+  },
+  {
+   "t": "kv",
+   "term": "B- Petrous part",
+   "value": "In the carotid canal inside the petrous part, the artery runs upwards, then passes forwards & medially to leave it, and passes through the foramen lacerum on the upper surface of the cartilage that close it to enter cavernous sinus."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Carotico-tympanic artery: Enters tympanic cavity.",
+    "Artery of pterygoid canal: For the pharynx."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "C- Cavernous part",
+   "value": "Inside cavernous sinus, the artery runs in upwards, then forwards & finally upwards. It leaves the sinus through anterior part of its roof. The artery is related inferolaterally to abducent nerve & medially to body of the sphenoid & sphenoid air sinus. Branches: Inferior hypophyseal artery for the posterior lobe of the pituitary gland."
+  },
+  {
+   "t": "kv",
+   "term": "D- Cerebral part",
+   "value": "(full course in neuroanatomy book)"
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Superior hypophyseal arteries arise from the ICA after leaving the cavernous sinus, they supply the infandibulum of the pituitary gland.",
+    "Ophthalmic artery. 3-Anterior cerebral artery. 4-Middle cerebral artery.",
+    "Posterior communicating artery.",
+    "Anterior choroidal artery N.B.: The petrous, cavernous and cerebral parts are called together the intracranial part of the internal carotid artery. It shows 6 bends to damp any sudden rise of pressure inside it."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Internal Jugular Vein (I.J.V.)"
+  },
+  {
+   "t": "kv",
+   "term": "Beginning",
+   "value": "It begins at the jugular foramen as a continuation of the sigmoid sinus. The right vein is usually larger than the left one."
+  },
+  {
+   "t": "kv",
+   "term": "Course",
+   "value": "It descends inside the carotid sheath lateral to the internal and common carotid arteries and vagus nerve."
+  },
+  {
+   "t": "kv",
+   "term": "Termination",
+   "value": "It ends below by joining the subclavian vein to form the brachiocephalic vein behind the medial end of clavicle."
+  },
+  {
+   "t": "p",
+   "text": "At its upper and lower ends, it forms superior and inferior bulbs. The superior bulb is fixed to the margins of the jugular foramen."
+  },
+  {
+   "t": "kv",
+   "term": "Surface anatomy",
+   "value": "A line is drawn from sternoclavicular joint till point between mastoid process & angle of mandible (It is the same surface marking of CCA, ICA & carotid sheath). Tributaries: From above downwards:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Inferior petrosal sinus.",
+    "Pharyngeal veins.",
+    "Common facial vein.",
+    "Lingual vein.",
+    "Superior thyroid vein.",
+    "Middle thyroid vein."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Superficial relations",
+   "value": "",
+   "items": [
+    "Styloid apparatus.",
+    "Posteromedial surface of parotid gland.",
+    "Posterior belly of digastric muscle with 2 small arteries related to it (occipital and posterior auricular).",
+    "Spinal part of accessory nerve crosses its upper part.",
+    "Inferior belly of omohyoid muscle.",
+    "Anterior jugular vein crosses its lower part.",
+    "Deep cervical lymph nodes.",
+    "Sternomastoid muscle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Deep relations",
+   "value": "",
+   "items": [
+    "Transverse process of atlas vertebra.",
+    "Levator scapulae.",
+    "Scalenus anterior muscle.",
+    "Phrenic nerve.",
+    "First part of subclavian artery.",
+    "Thoracic duct (on the left side only)."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Antero-medial relations",
+   "value": "",
+   "items": [
+    "Below: Common carotid artery and vagus nerve.",
+    "Above: Internal carotid artery and lower 4 cranial nerves."
+   ]
+  }
+ ]
+}

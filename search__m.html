@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Anatomy</title>
+<meta name="description" content="Search the head and neck handout.">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+<a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5.4" rx="6.2" ry="2.4"/><ellipse cx="12" cy="11.4" rx="6.2" ry="2.4"/><path d="M5.8 17.4c0 1.3 2.8 2.4 6.2 2.4s6.2-1.1 6.2-2.4"/><path d="M5.8 5.4v12M18.2 5.4v12"/></svg></span><span>Anatomy<small>Head &amp; neck</small></span></a>
+<button class="burger" aria-label="Menu" onclick="document.querySelector('.top nav').classList.toggle('open')">Menu</button>
+<nav><a href="index.html">Chapters</a><a href="bank.html">Question bank</a><a href="search.html" class="on">Search</a><a href="glossary.html">Glossary</a></nav>
+</div></header>
+<main><div class="wrap">
+<header class="chead" style="border-bottom:0;padding-bottom:6px">
+<div class="cnum">Search</div>
+<h1>Find it in the text</h1>
+<div class="csub">Searches every chapter of the handout: structures, relations, contents, branches.</div>
+</header>
+<div class="searchbox"><input type="search" id="q" placeholder="e.g. carotid sheath, platysma, pharyngeal arches" autocomplete="off"><button class="btn btn-ghost" id="clearBtn">Clear</button></div>
+<div class="results" id="results"></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<span>Built from the head and neck handout. Wording kept as the handout has it; explanations and questions are written for revision.</span>
+<span class="mono">ANATOMY · HEAD &amp; NECK</span></div></footer>
+<script src="assets/js/searchdata.js"></script><script src="assets/js/app.js"></script>
+<script>window.addEventListener("load",function(){setTimeout(function(){document.title="M:"+document.documentElement.scrollWidth+"x"+window.innerWidth;},60);});</script></body></html>

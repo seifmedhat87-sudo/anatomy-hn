@@ -1,0 +1,310 @@
+{
+ "num": 18,
+ "title": "Development of the face",
+ "pages": "232-237",
+ "ilos": [
+  "Describe the steps of development of the face.",
+  "Determine the development of palate.",
+  "Detect the congenital anomalies of face and palate.",
+  "Face is formed by growth and fusion of 5 prominences that are present around the stomodeum.",
+  "N.B.",
+  "Stomodeum is the depression which is present ventrally between forebrain bulge and pericardial bulge and its floor is bucco-pharyngeal membrane."
+ ],
+ "blocks": [
+  {
+   "t": "kv",
+   "term": "The 5 prominences are",
+   "value": "",
+   "items": [
+    "Median fronto-nasal prominence which is formed by proliferation of mesenchyme ventral to the brain vesicle. This prominence grows ventral to stomodeum."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "2st- Two maxillary prominences which are formed by forward growth of dorsal end of 1 pharyngeal arches. They grow lateral to stomodeum."
+  },
+  {
+   "t": "p",
+   "text": "3st- Two mandibular prominences which are formed by forward growth of ventral end of 1 pharyngeal arches. They grow caudal to stomodeum."
+  },
+  {
+   "t": "p",
+   "text": "Differentiation And Fusion of the 5 Prominences (Fig. 8)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "The fronto-nasal prominence During its downward growth, it shows the following changes:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- Two ectodermal thickenings are named nasal placodes that develop on both sides of the fronto-nasal prominence."
+  },
+  {
+   "t": "p",
+   "text": "- Nasal placodes become invaginated to form nasal pits. Each pit is surrounded by lateral and medial nasal prominences (folds)."
+  },
+  {
+   "t": "p",
+   "text": "- The maxillary prominences grow medially, compressing the medial nasal prominences towards midline. The two medial nasal prominences merge to form intermaxillary segment which separate the growing maxillary prominences."
+  },
+  {
+   "t": "kv",
+   "term": "Derivatives of fronto-nasal prominence",
+   "value": "",
+   "items": [
+    "Forehead, upper eye lid and bridge of nose.",
+    "The lateral nasal prominence contributes to the formation of ala of the nose.",
+    "Intermaxillary segment forms:",
+    "A labial component, which forms the philtrum of the upper lip.",
+    "An upper jaw component, which carries the four incisor teeth.",
+    "A palatal component, which forms the triangular primary palate.",
+    "The 2 maxillary prominences They grow & fuse with sides of fronto-nasal prominence, lateral nasal fold & then with sides of inter maxillary segment. They fuse caudally with mandibular prominences. They give: a-Upper part of the cheek and lower eye lid. b-The upper lip, except the philtrum. c-The upper jaw, except the median part carrying the 4 incisors d-The secondary palate."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "N.B. Nasolacrimal duct is formed as a cord of ectodermal cells at line of fusion between side of fronto-nasal and maxillary prominences. This cord of cells will be embedded beneath the fused prominences and then canalized to form nasolacrimal duct."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "The 2 mandibular prominences:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- They fuse above with the maxillary prominences forming lower part of the cheek."
+  },
+  {
+   "t": "p",
+   "text": "- The 2 mandibular processes fuse with each other forming the lower lip, the lower jaw and the floor of mouth cavity."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Trigeminal nerves supply the 5 facial prominences (ophthalmic nerves supply front-nasal prominence while maxillary and mandibular nerves supply maxillary and mandibular prominences respectively)."
+  },
+  {
+   "t": "p",
+   "text": "Development of face."
+  },
+  {
+   "t": "p",
+   "text": "Development of the face Development of face."
+  },
+  {
+   "t": "p",
+   "text": "Development of face."
+  },
+  {
+   "t": "h",
+   "text": "DEVELOPMENT OF THE PALATE"
+  },
+  {
+   "t": "p",
+   "text": "The palate is formed of two components:"
+  },
+  {
+   "t": "p",
+   "text": "A) The primary palate It is the small triangular anterior part of the palate which carries the incisive fossa. It develops from the intermaxillary segment of frontonasal prominence."
+  },
+  {
+   "t": "p",
+   "text": "B) The secondary palate It is the remaining larger part of the palate."
+  },
+  {
+   "t": "p",
+   "text": "- It is formed by 2 palatine shelves which arise from the maxillary prominences."
+  },
+  {
+   "t": "p",
+   "text": "- The 2 palatine shelves grow medially to fuse with each other, with the 1ry palate anteriorly and with the lower margin of developing nasal septum."
+  },
+  {
+   "t": "p",
+   "text": "N.B. Incisive fossa is formed at the junction between primary and secondary palates. OSSIFICATION: occurs in the anterior part of the palate forming the bony hard palate. The posterior part of the palate remains fleshy and forms the soft palate."
+  },
+  {
+   "t": "p",
+   "text": "Fused components of palate Components of developing palate Components of developing palate Fused components of palate"
+  },
+  {
+   "t": "h",
+   "text": "CONGENITAL ANOMALIES OF THE FACE & PALATE"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "OBLIQUE FACIAL CLEFT:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- It is a cleft lip which extends upwards along the side of the nose till the medial ends of eyelids."
+  },
+  {
+   "t": "p",
+   "text": "- In this case, the nasolacrimal duct is exposed."
+  },
+  {
+   "t": "p",
+   "text": "- It results from failure of fusion between the maxillary prominence with side of fronto-nasal prominence and intermaxillary segment."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "CLEFT LIP (HARE LIP):"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Unilateral cleft lip: is due to failure of fusion between the maxillary prominence and the intermaxillary segment on one side only.",
+    "Bilateral cleft lip: is due to failure of fusion between the maxillary prominence and the intermaxillary segment on both sides.",
+    "Median cleft lip: is due to defective formation of intermaxillary segment."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It is associated with failure of formation of the part of upper jaw that carries the incisors and primary palate."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "CLEFT PALATE: It is due to failure of fusion between the different segments of the palate. Cleft palate includes the following types:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Complete cleft palate:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- Unilateral complete cleft palate: A cleft runs between the two palatine shelves then extends between the primary and one secondary palate."
+  },
+  {
+   "t": "p",
+   "text": "- Bilateral complete cleft palate: The cleft between the two palatine shelves extends anteriorly in a V shaped manner separating primary palate from the 2 secondary palates."
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Partial cleft palate:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- Anterior: A cleft between primary and secondary palate, may be unilateral or bilateral."
+  },
+  {
+   "t": "p",
+   "text": "- Posterior: A cleft between two secondary palates posterior to incisive fossa. It could be limited to the uvula to form bifid uvula."
+  },
+  {
+   "t": "kv",
+   "term": "Normal and defective formation of palate",
+   "value": "Normal (A), unilateral cleft-lip (B), unilateral cleft lip, jaw & palate (C), bilateral cleft lip, jaw & palate (D), median posterior cleft palate (E) and unilateral complete cleft palate, jaw and lip (F)."
+  },
+  {
+   "t": "kv",
+   "term": "Congenital anomalies of face and palate",
+   "value": "unilateral cleft lip (A), bilateral cleft-lip (B), median cleft lip, jaw & palate (C), median posterior cleft palate (D) and oblique facial cleft (E)."
+  },
+  {
+   "t": "h",
+   "text": "DEVELOPMENT OF THE TONGUE"
+  },
+  {
+   "t": "p",
+   "text": "(I) Muscles of the tongue - Most of the tongue muscles are derived from the 2 , 3 and 4 occipital myotomes."
+  },
+  {
+   "t": "p",
+   "text": "- Some of the tongue muscles differentiated in situ."
+  },
+  {
+   "t": "p",
+   "text": "(II) Mucous membrane 2 st Anterior /3 arises from 3 swellings derived from the 1 pharyngeal arches - One median swelling: tuberculum impar."
+  },
+  {
+   "t": "p",
+   "text": "- Two lateral lingual swellings."
+  },
+  {
+   "t": "p",
+   "text": "Posterior /3 develops from the hyobranchial eminence (copula):"
+  },
+  {
+   "t": "p",
+   "text": "- The hyobranchial eminence: is formed by mesoderm of the second, third, and part of the fourth arch."
+  },
+  {
+   "t": "p",
+   "text": "- The tissue of the 3 arch overgrows that of the 2 arch."
+  },
+  {
+   "t": "p",
+   "text": "1 2"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "The posterior /3 is separated from the anterior /3 by the sulcus terminalis.",
+    "At first the tongue is fused with the floor of the pharyngeal gut. Later, linguo-gingival groove appears on either side and frees the tongue from the floor of the mouth."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nerve supply of the tongue The composite character of the tongue is indicated by its innervation."
+  },
+  {
+   "t": "p",
+   "text": "Motor Hypoglossal nerve (nerve of occipital myotomes)."
+  },
+  {
+   "t": "kv",
+   "term": "General sensation",
+   "value": "lingual of mandibular (nerve of 1 Anterior arch)."
+  },
+  {
+   "t": "p",
+   "text": "/3st Taste sensation: Chorda tympani (pretrematic nerve of the 1"
+  },
+  {
+   "t": "h",
+   "text": "Sensory"
+  },
+  {
+   "t": "p",
+   "text": "arch)."
+  },
+  {
+   "t": "kv",
+   "term": "General and taste sensation",
+   "value": "Posterior - Glossopharyngeal nerve (nerve of the 3 arch). /3th - Internal laryngeal of superior laryngeal nerve (nerve of the 4 arch). Congenital anomalies Development of tongue Bifid tongue Tongue tie",
+   "items": [
+    "Bifid tongue: a rare anomaly due to failure of fusion of the 2 lingual swellings.",
+    "Microglossia: is abnormally small-sized tongue.",
+    "Macroglossia: is abnormally large-sized tongue.",
+    "Tongue tie: due to failure of development of the linguo-gingival groove. The frenulum extends to the tip of the tongue preventing its protrusion ."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Microglossia Macroglossia"
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "num": 5,
+ "title": "Anterior triangle of the neck",
+ "pages": "143-147",
+ "ilos": [
+  "Mention the boundaries and the subdivisions of the anterior triangle of the neck.",
+  "Describe the boundaries floor and contents of the digastric triangle.",
+  "Describe the boundaries and contents of the carotid triangle.",
+  "Describe the infrahyoid muscles and give their action and nerve supply."
+ ],
+ "blocks": [
+  {
+   "t": "kv",
+   "term": "Boundaries",
+   "value": "",
+   "items": [
+    "Above: Lower border of mandible.",
+    "Anteriorly: Midline of neck.",
+    "Posteriorly: Anterior border of sternomastoid."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Divisions",
+   "value": "It is divided into 3½ triangles by digastric and superior belly of omohyoid muscles."
+  },
+  {
+   "t": "kv",
+   "term": "Digastric Triangle",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Boundaries",
+   "value": "",
+   "items": [
+    "Above: Lower border of mandible.",
+    "Below and behind: Posterior belly of digastric muscle and stylohyoid muscle.",
+    "Below and in front: Anterior belly of digastric muscle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Roof",
+   "value": "Skin, superficial fascia, platysma and deep fascia containing cutaneous nerves."
+  },
+  {
+   "t": "kv",
+   "term": "Floor",
+   "value": "Mylohyoid muscle and part of the hyoglossus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Contents",
+   "value": "",
+   "items": [
+    "Gland: Submandibular salivary gland with submandibular lymph nodes on its surface. The lower part of parotid gland lies in its posterior part.",
+    "Vessels:",
+    "Facial artery: It ascends on the posterior border of submandibular gland then deep to it."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It gives its submental artery."
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Anterior facial vein: It lies superficially on the inferolateral surface of the submandibular gland."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Nerves:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Hypoglossal nerve: On the hyoglossus muscle.",
+    "Nerve to mylohyoid: On the surface of mylohyoid muscle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Submental Triangle",
+   "value": "Unpaired triangle, half of this triangle presents in each anterior triangle."
+  },
+  {
+   "t": "kv",
+   "term": "Boundaries",
+   "value": "",
+   "items": [
+    "Below: Body of the hyoid bone (forms its base).",
+    "On each side: Anterior belly of digastric.",
+    "Above: Chin (forms its apex)."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Floor",
+   "value": "Parts of both mylohyoid muscles and median raphe."
+  },
+  {
+   "t": "kv",
+   "term": "Contents",
+   "value": "Submental lymph nodes, and submental veins."
+  },
+  {
+   "t": "h",
+   "text": "Carotid Triangle"
+  },
+  {
+   "t": "kv",
+   "term": "Boundaries",
+   "value": "Behind: Upper part of sternomastoid muscle."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Above: Posterior belly of digastric and stylohyoid muscles.",
+    "Below and in front: Superior belly of omohyoid muscle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Roof",
+   "value": "As digastric triangle."
+  },
+  {
+   "t": "kv",
+   "term": "Floor",
+   "value": "Side of pharynx (inferior & middle constrictor muscles), thyrohyoid & hyoglossus muscles."
+  },
+  {
+   "t": "kv",
+   "term": "Contents",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Blood vessels",
+   "value": "(3 carotid arteries and internal jugular vein)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "The common carotid artery (CCA): It divides opposite the upper border of thyroid cartilage into external and internal carotid arteries.",
+    "External carotid artery (ECA): It ascends anteromedial to internal carotid artery, outside the carotid sheath and gives 5 branches in the triangle:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Superior thyroid artery: It passes downwards and forwards.",
+    "Lingual artery: It runs forwards with an upward loop opposite the tip of the greater horn of hyoid bone.",
+    "Facial artery: It runs forwards and upwards above the lingual artery.",
+    "Occipital artery: It passes upwards and backwards along the lower border of the posterior belly of digastric muscle.",
+    "Ascending pharyngeal artery: It is directed upwards on the medial side of internal carotid artery."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Internal carotid artery (ICA): It lies posterolateral to external carotid artery, ascends inside the carotid sheath and gives no branches in the neck.",
+    "Veins: Superior thyroid, lingual and common facial veins. They terminate in the internal jugular vein that lies inside carotid sheath, posterolateral to ICA.",
+    "Carotid sheath: It is a tube of deep fascia surrounding the common carotid artery, internal carotid artery, internal jugular vein and vagus nerve (see deep cervical fascia)."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "B- Nerves",
+   "value": "",
+   "items": [
+    "Hypoglossal nerve (12 cranial nerve): It crosses superficial to 3 arteries: internal carotid, external carotid & loop of lingual artery. It gives descendens hypoglossi which passes in front of internal carotid & common carotid arteries to form ansa cervicalis.",
+    "Internal and external laryngeal nerves: They lie medial to external carotid artery below the hyoid bone.",
+    "Spinal root of accessory nerve and vagus nerve: They lie mostly under cover of sternomastoid muscle.",
+    "Sympathetic trunk: It lies deep to CCA and internal carotid artery."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "C- Deep cervical lymph nodes",
+   "value": "It lies along the internal jugular vein."
+  },
+  {
+   "t": "kv",
+   "term": "Muscular Triangle",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Boundaries",
+   "value": "",
+   "items": [
+    "In front: Midline of the neck from the hyoid bone to the sternum.",
+    "Above and behind: Superior belly of omohyoid.",
+    "Below and behind: Anterior border of sternomastoid. Floor: Thyroid cartilage, cricoid cartilage, thyrohyoid membrane. Contents:",
+    "Three infrahyoid muscles: Sternohyoid, sternothyroid and thyrohyoid.",
+    "Structures in the median region of the neck below the hyoid bone:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Thyrohyoid membrane, laryngeal prominence, cricothyroid ligament, cricothyroid muscle, isthmus of thyroid gland, jugular arch, and inferior thyroid veins."
+  },
+  {
+   "t": "h",
+   "text": "Infrahyoid Muscles"
+  },
+  {
+   "t": "p",
+   "text": "Four strap muscles on each side of midline of the neck. They lie below the hyoid bone deep to skin, superficial fascia including platysma & general investing fascia. They cover the larynx (thyroid & cricoid cartilages), trachea and thyroid gland. Arrangements: Two superficial (Sternohyoid & superior belly of omohyoid) and 2 deep muscles (Sternothyroid and Thyrohyoid muscles)."
+  },
+  {
+   "t": "h",
+   "text": "Muscle Origin Insertion Action Nerve"
+  },
+  {
+   "t": "p",
+   "text": "supply"
+  },
+  {
+   "t": "kv",
+   "term": "A- Sternohyoid",
+   "value": "Upper posterior Lower border (superficial & surface of of body of hyoid medial) All muscles manubrium & bone it may be absent or are supplied posterior aspect of double They act by branches medial end of clavicle together from ansa"
+  },
+  {
+   "t": "kv",
+   "term": "B- Omohyoid",
+   "value": "2 1. Upper 1. Intermedi during cervicalis bellies: scapular ate swallowin except one"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Inferior belly g to muscle border near tendon",
+    "Superior belly depress (thyrohyoid) supra- 2. Body of (superficial & scapular hyoid which is lateral) They unite at notch & hyoid bone bone & supplied by angle by lateral to ligament thyroid a branch intermediate tendon sternohyoi cartilage. from C1",
+    "Intermediate d muscle which is attached to directly via tendon of medial end of hypoglossal omohyoid clavicle by a fibrous nerve. muscle sling"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "C- Sternothyroid",
+   "value": "Posterior aspect of (below oblique line manubrium inferior Oblique line of thyroid cartilage) to sternohyoid and of thyroid It is shorter & wider posterior edge of cartilage than sternohyoid & it 1st costal cartilage lies deep & partly medial to it D- Thyrohyoid Body & lower (above oblique line Oblique line of border of the of thyroid cartilage) thyroid cartilage greater horn of hyoid bone"
+  }
+ ]
+}

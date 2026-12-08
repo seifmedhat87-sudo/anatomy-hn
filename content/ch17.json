@@ -1,0 +1,295 @@
+{
+ "num": 17,
+ "title": "Development of the head and neck",
+ "pages": "227-231",
+ "ilos": [
+  "Identify the term pharyngeal apparatus.",
+  "Determine time of formation and structure of pharyngeal apparatus.",
+  "Name the skeletal and muscular derivatives of pharyngeal arches.",
+  "Name the derivatives of pharyngeal clefts.",
+  "Name the derivatives of pharyngeal pouches."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "Development of Head & Neck"
+  },
+  {
+   "t": "p",
+   "text": "Skeleton and muscles of the head and neck are derived from intraembryonic mesoderm (paraxial and lateral plate) and neural crest."
+  },
+  {
+   "t": "p",
+   "text": "Pharyngeal Apparatus (Branchial Apparatus)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "The most typical feature in the development of head and neck is the formation of pharyngeal or branchial arches (Fig. 1).",
+    "Pharyngeal apparatus is composed of 6 pharyngeal arches which are separated from each other:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- Externally by 4 pharyngeal clefts."
+  },
+  {
+   "t": "p",
+   "text": "- Internally by 4 pharyngeal pouches."
+  },
+  {
+   "t": "h",
+   "text": "PHARYNGEAL ARCHES"
+  },
+  {
+   "t": "kv",
+   "term": "Definition",
+   "value": "Pharyngeal arches are 6 curved cylindrical mesodermal thickenings on each side of the pharyngeal gut (Fig. 1)."
+  },
+  {
+   "t": "kv",
+   "term": "Components",
+   "value": "Each pharyngeal arch consists of a core of mesodermal tissue covered on the outside by surface ectoderm and on the inside by endoderm. Each arch has its own arterial and nerve supply (Fig. 2 & 3)."
+  },
+  {
+   "t": "kv",
+   "term": "Source of contents of the arches",
+   "value": "From paraxial and lateral plate mesoderm as well as neural crest cells."
+  },
+  {
+   "t": "kv",
+   "term": "Time of appearance",
+   "value": "",
+   "items": [
+    "These arches appear during the fourth and fifth weeks of development.",
+    "The cranial arches precede the caudal ones in development and in prominence."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Fig. 1: Developing pharyngeal arches Fig. 2: Structure of the pharyngeal arch Fig. 3: Nerve supply of the developing pharyngeal arches Fig. 4: Skeletal fate of pharyngeal arches Fate of Pharyngeal Arches (Fig. 4): Each arch forms an embryonic cartilage which may form bones, ligaments or remain as cartilage."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "First pharyngeal (mandibular) arch: It has maxillary and mandibular processes:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "A- Muscles",
+   "value": "mylohyoid, anterior belly of digastric, tensor palati, tensor tympani and mastication muscles."
+  },
+  {
+   "t": "kv",
+   "term": "B- Embryonic cartilage",
+   "value": "Meckel’s cartilage."
+  },
+  {
+   "t": "kv",
+   "term": "C- Skeleton",
+   "value": "",
+   "items": [
+    "Maxillary process gives rise to maxilla, zygomatic & part of temporal bones.",
+    "Mandibular process gives rise to Meckel’s cartilage. Dorsal end of the cartilage forms malleus & incus while ventral end forms part of mandible."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The rest of the cartilage degenerates. N.B. Most of mandible is ossified by a membranous ossification."
+  },
+  {
+   "t": "kv",
+   "term": "D- Ligaments",
+   "value": "Sphenomandibular ligament and anterior ligament of malleus are developed from the perichondrium of the degenerated cartilage."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Trigeminal nerve."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Second pharyngeal (Hyoid) arch: It gives the following derivatives:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "A- Muscles",
+   "value": "Occipito-frontalis, platysma, posterior belly of digastric, stylohyoid and stapedius muscles as well as muscles of the face."
+  },
+  {
+   "t": "kv",
+   "term": "B- Embryonic cartilage",
+   "value": "Reichert's cartilage."
+  },
+  {
+   "t": "kv",
+   "term": "C- Skeleton",
+   "value": "The dorsal end of Reichert’s cartilage forms stapes, styloid process while the ventral end forms the upper part of body of hyoid with its lesser horn. Remaining part of the cartilage degenerates."
+  },
+  {
+   "t": "kv",
+   "term": "D- Ligament",
+   "value": "Stylohyoid ligament is developed from the perichondrium of the degenerated Reichert’s cartilage."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Facial nerve."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Third pharyngeal arch: It gives the following derivatives:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "A- Muscles",
+   "value": "Stylopharyngeus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "B- Skeleton",
+   "value": "Lower part of the body of hyoid with its greater horn."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Glossopharyngeal nerve."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Fourth pharyngeal arch: It gives the following derivatives:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "A- Muscles",
+   "value": "Extrinsic laryngeal muscle (crico-thyroid), pharyngeal & levator palate muscles."
+  },
+  {
+   "t": "kv",
+   "term": "B- Cartilages",
+   "value": "Upper part of thyroid cartilage."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Superior laryngeal and pharyngeal branches of vagus nerve."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Fifth pharyngeal arch: either never forms in human or forms & rapidly regresses.",
+    "Sixth pharyngeal arch: It gives the following derivatives:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "A- Muscles",
+   "value": "Intrinsic laryngeal muscles."
+  },
+  {
+   "t": "kv",
+   "term": "B- Cartilages",
+   "value": "Lower part of thyroid cartilage and rest of laryngeal cartilages."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Recurrent laryngeal nerve from vagus nerve."
+  },
+  {
+   "t": "p",
+   "text": "Derivatives of The Pharyngeal Clefts (ECTODERM) (Fig. 5st) 1 cleft: forms the external auditory meatus and the outer layer of the ear drum."
+  },
+  {
+   "t": "p",
+   "text": "2 , 3 and 4 clefts: Active proliferation of mesodermal tissue in the 2 arch leads to its downwards growth to overlap 3 & 4 arches & related clefts. Finally, it merges with epicardial ridge in the neck."
+  },
+  {
+   "t": "p",
+   "text": "- Second arch is separated from 2 , 3 & 4 clefts by cervical sinus which will be completely obliterated leaving no remnants."
+  },
+  {
+   "t": "p",
+   "text": "DERIVATIVES OF THE PHARYNGEAL POUCHES (ENDODERM) (Fig. 6) Each pouch has dorsal and ventral wings."
+  },
+  {
+   "t": "p",
+   "text": "1 pouch: It forms the tubo-tympanic recess which gives rise to Eustachian tube, middle ear cavity, mastoid antrum and inner layer of the ear drum."
+  },
+  {
+   "t": "p",
+   "text": "2 pouch: The endodermal lining of the 2 pharyngeal pouch proliferates & forms buds which are invaded by mesodermal tissue, forming the palatine tonsil. At 3 & 5 months, palatine tonsils become invaded by lymphatic tissue. Remaining part of the pouch will persist as tonsillar fossa."
+  },
+  {
+   "t": "p",
+   "text": "3 pouch: The dorsal wing of the 3 pouch forms the inferior parathyroid gland. The ventral wing forms the thymus gland. Both gland primordia lose their connection with the pharyngeal wall to reach their destination."
+  },
+  {
+   "t": "p",
+   "text": "4 pouch:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "The dorsal wing forms the superior parathyroid gland.",
+    "The ventral wing forms the ultimobranchial body, which is later gives rise to the parafol-licular (C) cells of the thyroid gland."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Fig. 5: Fate of pharyngeal clefts Fig. 6: Fate of pharyngeal pouches"
+  },
+  {
+   "t": "h",
+   "text": "BIRTH DEFECTS IN THE PHARYNGEAL REGION (Fig. 7)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Ectopic thymic and parathyroid tissue - The thymus may remain in the neck."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- The inferior parathyroid is more variable in position than the superior one."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Branchial cyst - It is a cystic swelling lying anywhere along the anterior border of sternomastoid."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "- It results from failure of obliteration of the cervical sinus."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "External cervical (branchial) fistula: the branchial cyst opens externally into the skin.",
+    "Internal cervical (branchial) fistula: the branchial cyst opens internally into pharynx."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Fig. 7: Cervical cysts and fistulae"
+  }
+ ]
+}

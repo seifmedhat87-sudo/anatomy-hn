@@ -1,0 +1,196 @@
+{
+ "num": 1,
+ "title": "Cervical fascia",
+ "pages": "126-128",
+ "ilos": [
+  "Describe the structures embedded in the superficial fascia of the neck.",
+  "Describe the features and attachment of the investing fascia of the neck.",
+  "Discuss other subdivisions of deep fascia of the neck & name their sites & extensions."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "Superficial Cervical Fascia"
+  },
+  {
+   "t": "p",
+   "text": "It is a thin layer of fascia embedded in it the following structures:"
+  },
+  {
+   "t": "kv",
+   "term": "Superficial veins",
+   "value": "External jugular vein and its tributaries."
+  },
+  {
+   "t": "kv",
+   "term": "Cutaneous nerves",
+   "value": "They are the cutaneous branches of cervical plexus:",
+   "items": [
+    "Lesser occipital nerve.",
+    "Great auricular nerve.",
+    "Transverse cutaneous nerve of the neck.",
+    "Supraclavicular nerves."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Superficial cervical lymph nodes",
+   "value": "They lie superficial to sternomastoid muscle along external jugular vein. They receive lymph from occipital and mastoid lymph nodes and drain it to deep cervical lymph nodes."
+  },
+  {
+   "t": "kv",
+   "term": "Platysma",
+   "value": "It is a broad sheet of muscle fibers."
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "Deep fascia covering deltoid and pectoralis major muscles."
+  },
+  {
+   "t": "kv",
+   "term": "Insertion",
+   "value": "",
+   "items": [
+    "Lower border of the body of mandible.",
+    "Blends with the muscles at the angle of the mouth.",
+    "The muscle fibers interlace with that of opposite side below symphysis menti."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Cervical branch of facial nerve."
+  },
+  {
+   "t": "kv",
+   "term": "Action",
+   "value": "",
+   "items": [
+    "Wrinkles the skin of neck.",
+    "Depresses the angle of the mouth.",
+    "Assists in depression of the mandible."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Contents of the Superficial Fascia of the Neck"
+  },
+  {
+   "t": "h",
+   "text": "Deep Cervical Fascia (Deep Fascia of the Neck)"
+  },
+  {
+   "t": "kv",
+   "term": "Investing Layer of Deep Fascia",
+   "value": "It surrounds the whole neck."
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Posteriorly: It is continuous with ligamentum nuchae and C7 spine. Then, it splits to surround trapezius muscle and lastly it forms the roof of posterior triangle.",
+    "Laterally & anteriorly: The fascia splits to surround sternomastoid muscle then it covers anterior triangle and becomes continuous with the corresponding fascia of opposite side. In the middle, it is attached to; symphyis menti, body of hyoid bone & manubrium sterni."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Superiorly: It is attached to the superior nuchal line, mastoid process & lower border of mandible. Between angle of mandible & mastoid process, the fascia splits to cover the parotid gland forming parotid fascia. The superficial layer is fixed to zygomatic arch & the deep layer to styloid process & tympanic plate. The part of the parotid fascia extending from the styloid process to angle of mandible is thickened to form stylomandibular ligament.",
+    "Inferiorly: It is attached to acromion, clavicle & manubrium. Short distance above sternum, the fascia splits into 2 layers enclosing supra-sternal space which contains: (1) Lower ends of anterior jugular veins, (2) Jugular arch connecting both anterior jugular veins, (3) Sternal head of sternomastoid & (4) Some lymph nodes.",
+    "Structures that pierce the general investing fascia:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "External jugular vein pierces the fascia one inch above the clavicle.",
+    "Anterior facial vein pierces it one finger below the mandible.",
+    "All cutaneous branches of cervical plexus."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Prevertebral Fascia",
+   "value": "",
+   "items": [
+    "It covers the prevertebral muscles & extends from the base of skull (above) to 3 thoracic vertebra (below) where it blends with anterior longitudinal ligament. Laterally, it covers scalenus anterior muscle & muscles forming floor of the posterior triangle (scalenus medius, levator scapulae & splenius capitis) then it fades under trapezius muscle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Pretracheal Fascia",
+   "value": "",
+   "items": [
+    "It lies in front & sides of trachea & splits to invest thyroid gland connecting it to its oblique line and to arch of cricoid cartilages (the larynx). That is why the thyroid gland moves up and down with larynx during swallowing.",
+    "Laterally it blends with carotid sheath; inferiorly it invests inferior thyroid veins and is continuous inside the thoracic cavity with the fibrous pericardium."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Buccopharyngeal Fascia & Pharyngobasilar Fascia",
+   "value": "(see pharynx)"
+  },
+  {
+   "t": "kv",
+   "term": "Carotid Sheath",
+   "value": "A tube of deep fascia that invests the big vessels & nerves of the neck except for external carotid artery. It extends from base of the skull to the root of the neck. Attachments:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Above: It is attached to a tympanic plate and petrous part of temporal bone.",
+    "Anteriorly: It is connected to pretracheal fascia.",
+    "Posteriorly: It is continuous with prevertebral fascia."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Contents",
+   "value": "",
+   "items": [
+    "Common and internal carotid arteries medially.",
+    "Internal jugular vein laterally.",
+    "Vagus nerve in between and slightly posteriorly.",
+    "Sympathetic chain is embedded in its posterior wall & ansa cervicalis is embedded in its anterior wall.",
+    "The upper part of the sheath, above posterior belly of digastric muscle, contains lower 4 cranial nerves while lower part of the sheath contains the vagus nerve only."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Anteriorly",
+   "value": "",
+   "items": [
+    "Muscles: Infrahyoid, sternomastoid.",
+    "Gland: Thyroid lobe.",
+    "Veins: Superior and middle thyroid."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Posteriorly",
+   "value": "",
+   "items": [
+    "Cervical vertebrae, prevertebral muscles and fascia.",
+    "Arteries: Inferior thyroid and vertebral arteries."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Medially",
+   "value": "",
+   "items": [
+    "Larynx and pharynx (above).",
+    "Trachea and oesophagus with recurrent laryngeal nerve in between (below)."
+   ]
+  }
+ ]
+}

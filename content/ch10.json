@@ -1,0 +1,243 @@
+{
+ "num": 10,
+ "title": "Oral cavity",
+ "pages": "183-188",
+ "ilos": [
+  "Describe the parts and the boundaries of the mouth cavity.",
+  "Describe the structures forming the floor of the oral cavity.",
+  "Describe the nerve supply of the upper and lower gingival.",
+  "Describe the characteristic features of the lower and upper surfaces of the tongue.",
+  "Name the intrinsic and extrinsic muscles of the tongue and give their action and nerve supply.",
+  "ORAL (MOUTH) CAVITY"
+ ],
+ "blocks": [
+  {
+   "t": "kv",
+   "term": "Two Parts",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Vestibule of the mouth",
+   "value": "It lies between the teeth and gums internally and the cheeks and lips externally. Parotid duct opens into it opposite the upper 2 molar tooth."
+  },
+  {
+   "t": "p",
+   "text": "N.B.: The cheek: Consists of: Skin, buccal pad of fat, buccopharyngeal fascia, buccinator muscle, buccal glands (mucous glands) and mucous membrane of the vestibule."
+  },
+  {
+   "t": "kv",
+   "term": "Mouth cavity proper",
+   "value": "Boundaries:"
+  },
+  {
+   "t": "kv",
+   "term": "In front and sides",
+   "value": "The teeth and gums."
+  },
+  {
+   "t": "kv",
+   "term": "Behind",
+   "value": "It communicates with the pharynx through the oropharyngeal isthmus."
+  },
+  {
+   "t": "kv",
+   "term": "Above (Roof)",
+   "value": "Consists of hard and soft palate."
+  },
+  {
+   "t": "kv",
+   "term": "Below (Floor)",
+   "value": "Consists of the following structures:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Anterior 2/3 of the tongue.",
+    "Lower surface of the tongue: showing:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Frenulum linguae: a fold of mucous membrane present in the midline which connects the tongue with the floor of mouth. There are 2 structures lying lateral to it: (1) deep vein of tongue, (2) fimbriated ridge (plica fimbriata).",
+    "Sublingual papilla: small elevation on each side of the lower end of the frenulum of the tongue, receives the orifice of the submandibular duct.",
+    "Sublingual fold: elevated mucous fold by sublingual gland. It lies lateral to sublingual papilla & it shows orifices of the small ducts of sublingual glands."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Mylohyoid muscle with structures above and below it (P. 22) Nerve supply of gum (Gingivae):"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Upper gingivae",
+   "value": "",
+   "items": [
+    "Outer surface is supplied by anterior, middle and posterior superior alveolar nerves.",
+    "Inner surface is supplied by the greater palatine and nasopalatine nerves."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Lower gingivae",
+   "value": "",
+   "items": [
+    "Outer surface is supplied by the buccal nerve and mental branch of inferior alveolar nerve.",
+    "Inner surface is supplied by the lingual nerve."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Mouth cavity"
+  },
+  {
+   "t": "h",
+   "text": "Coronal Section of Mouth"
+  },
+  {
+   "t": "p",
+   "text": "The floor of the mouth (structures above mylohyoid muscle)"
+  },
+  {
+   "t": "h",
+   "text": "THE TONGUE"
+  },
+  {
+   "t": "p",
+   "text": "The tongue is a mass of muscles invested by mucous membrane."
+  },
+  {
+   "t": "p",
+   "text": "It has tip, margins, root, and 2 surfaces (lower ventral and upper dorsal)."
+  },
+  {
+   "t": "kv",
+   "term": "A- The lower (ventral) surface",
+   "value": "It is the part related to the floor of mouth. It is smooth and has the following characters:",
+   "items": [
+    "The frenulum linguae: A raised ridge of mucous membrane in the midline, connecting the tongue to the floor of mouth. It ends posteriorly by sublingual papillae.",
+    "A deep lingual vein: Lies on either side of the frenulum and extends backwards from the tip of the tongue.",
+    "Fimbriated ridge: Lies lateral to the deep lingual vein."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "B- The upper (dorsal) surface",
+   "value": "It is rough due to lingual papillae and is divided into 2 parts; anterior 2/3 and posterior 1/3 by a V-shaped groove called sulcus terminalis. Anterior 2/3 Posterior 1/3 nerves glossopharyngeal nerve",
+   "items": [
+    "Oral part lies in the mouth cavity 1- Pharyngeal part lies in the",
+    "Directed upwards oropharynx",
+    "Contains lingual papillae 2- Directed backwards (filiform, fungiform, vallate 3- Contains a mass of lymphoid and foliate) tissue in the submucosa called",
+    "It has 2 sensory nerves: lingual tonsil lingual and chorda tympani 4- It has one sensory nerve:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Muscles of the tongue",
+   "value": "",
+   "items": [
+    "Extrinsic muscles (p.24)",
+    "Intrinsic muscles Superior and inferior longitudinal, vertical, and transverse. They change the shape of the tongue; turn the tip upwards or downwards and fold its borders"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve Supply",
+   "value": "All intrinsic and extrinsic tongue muscles are supplied by the hypoglossal nerve except the palatoglossus which is supplied by the pharyngeal plexus."
+  },
+  {
+   "t": "kv",
+   "term": "Blood Supply of the Tongue",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Arterial supply",
+   "value": "",
+   "items": [
+    "Deep artery of tongue (profunda linguae): It is the continuation of lingual artery which supplies anterior part & tip of tongue. It anastomoses with the opposite artery at the tip.",
+    "Two dorsal lingual arteries: Arise from 2 part of lingual artery to supply the posterior part of the tongue."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "B- Venous drainage",
+   "value": "",
+   "items": [
+    "Deep vein of the tongue: It is the principal vein of the tongue which begins at the tip of tongue passes on the lower surface of the tongue to drain into lingual vein.",
+    "Two venae comitants of lingual artery: They pass deep to hyoglossus muscle, receiving the 2 dorsal lingual veins and drain into the lingual vein."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve Supply of the Tongue",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Motor",
+   "value": "(p. 56)"
+  },
+  {
+   "t": "kv",
+   "term": "B- Sensory",
+   "value": "",
+   "items": [
+    "Anterior 2/3 are supplied by 2 nerves:",
+    "Lingual nerve: For general sensation (pain, temperature, touch).",
+    "Chorda tympani nerve: For taste sensation.",
+    "Posterior 1/3 is supplied by one nerve:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Glossopharyngeal nerve",
+   "value": "For both general and taste sensation."
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Root of tongue in front of epiglottis:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Internal laryngeal nerve (from vagus nerve) for general sensation."
+  },
+  {
+   "t": "p",
+   "text": "N.B.: All the lingual papillae contain taste buds except filiform papillae."
+  },
+  {
+   "t": "kv",
+   "term": "Lymph Drainage of the Tongue",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Anterior 2/3 of the tongue",
+   "value": "Drained by marginal and central vessels into the following lymph nodes:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Lymph vessels from the tip and frenulum of the tongue: They drain into submental lymph nodes.",
+    "Lymph vessels from margins of tongue: They pass to submandibular, jugulo-digastric, and jugulo-omohyoid lymph nodes on the same side.",
+    "Central lymph vessels: They descend in the median plane between the 2 genioglossi muscles. They accompany the deep lingual veins to end in the submandibular, jugulo-digastric and jugulo-omohyoid lymph nodes of both sides."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "B- Posterior 1/3 of the tongue",
+   "value": "Drained by lymph vessels to jugulo-digastric and jugulo-omohyoid lymph nodes (on the same side in case of the margins or both sides in case of its central part)."
+  }
+ ]
+}

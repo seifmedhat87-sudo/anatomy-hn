@@ -1,0 +1,39 @@
+{
+ "num": 4,
+ "title": "Prevertebral muscles",
+ "pages": "142",
+ "ilos": [
+  "Name the prevertebral muscles and give their nerve supply and action."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "Prevertebral Muscles"
+  },
+  {
+   "t": "p",
+   "text": "They are 4 muscles lying directly in front of the vertebrae, covered by prevertebral fascia and supplied by the ventral rami of the cervical nerves."
+  },
+  {
+   "t": "kv",
+   "term": "They are",
+   "value": "",
+   "items": [
+    "Longus colli: It lies in front of all cervical and upper 3 thoracic vertebrae."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It has upper & lower oblique parts and a middle vertical part. It flexes the neck forwards."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Longus capitis: It lies in front of rectus capitis anterior muscle. It flexes the head.",
+    "Rectus capitis anterior: It lies deep (behind) to upper part of the longus capitis muscle. It flexes the head.",
+    "Rectus capitis lateralis: It bends the head to the same side."
+   ]
+  }
+ ]
+}

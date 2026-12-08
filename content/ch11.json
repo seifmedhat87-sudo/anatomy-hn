@@ -1,0 +1,493 @@
+{
+ "num": 11,
+ "title": "Soft palate and pharynx",
+ "pages": "189-200",
+ "ilos": [
+  "Name the muscles of the soft palate and gives their actions.",
+  "Describe the nerve supply and blood supply of the soft palate.",
+  "Give the beginning, end, length and relations of the pharynx.",
+  "Describe the longitudinal muscles of the pharynx and give their attachments, nerve supply and actions.",
+  "Describe the parts of the pharynx and give their anatomical features.",
+  "Name the gaps between the constrictor muscles of the pharynx and name the structures passing through each gap.",
+  "Define nerve supply, blood supply and lymph drainage of the pharynx."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "SOFT PALATE"
+  },
+  {
+   "t": "p",
+   "text": "A soft movable fleshy fold attached to the posterior border of the hard palate and hangs down between the oropharynx and nasopharynx."
+  },
+  {
+   "t": "p",
+   "text": "It consists of a fold of mucosa containing palatine aponeurosis, palatine muscles, and mucous glands. The palatine aponeurosis is the expanded tendon of tensor palati muscle. It is attached to the posterior border and inferior surface of the hard palate behind the palatine crest."
+  },
+  {
+   "t": "h",
+   "text": "Muscles of Soft Palate"
+  },
+  {
+   "t": "p",
+   "text": "They are 5 muscles named Tensor palati, Levator palati, Palatoglossus, Palatopharyngeus and Musculus uvulae."
+  },
+  {
+   "t": "kv",
+   "term": "Actions",
+   "value": "",
+   "items": [
+    "Tensor palati: It makes the soft palate tense",
+    "Levator palati: It elevates the soft palate",
+    "Palatoglossus: It elevates the tongue and closes the oropharyngeal Isthmus",
+    "Palatopharyngeus: It elevates and shortens the pharynx",
+    "Musculus uvulae: It shortens uvula and prevents eversion of soft palate. It elevates and retracts the uvula."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve Supply of Soft Palate",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Motor",
+   "value": "All muscles of the soft palate are supplied by the pharyngeal plexus (cranial root of accessory nerve through pharyngeal branch of vagus), except tensor palati which is supplied by mandibular nerve (via the nerve to medial pterygoid)."
+  },
+  {
+   "t": "kv",
+   "term": "B- Sensory",
+   "value": "Lesser palatine nerve and glossopharyngeal nerve."
+  },
+  {
+   "t": "kv",
+   "term": "Blood Supply of the Palate",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Hard palate",
+   "value": "Greater palatine artery (from maxillary artery)."
+  },
+  {
+   "t": "kv",
+   "term": "B- Soft palate",
+   "value": "",
+   "items": [
+    "Lesser palatine arteries (from greater palatine artery).",
+    "Ascending palatine artery (from cervical part of facial artery).",
+    "Ascending pharyngeal artery (from ECA)."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Auditory tube Levator palati muscle Tensor palati muscle Palatopharyngeus muscle Palatoglossus muscle"
+  },
+  {
+   "t": "h",
+   "text": "Muscles of Soft Palate"
+  },
+  {
+   "t": "p",
+   "text": "see from front Posterior nasal openings & spine"
+  },
+  {
+   "t": "h",
+   "text": "Oropharyngeal"
+  },
+  {
+   "t": "p",
+   "text": "isthmus"
+  },
+  {
+   "t": "h",
+   "text": "Muscles of Soft Palate"
+  },
+  {
+   "t": "p",
+   "text": "seen from behind"
+  },
+  {
+   "t": "h",
+   "text": "THE PHARYNX"
+  },
+  {
+   "t": "p",
+   "text": "It is a funnel-shaped muscular tube, 5th inches long which extends from the base of the skull to the level of the 6 cervical vertebra where it ends and the oesophagus begins. It lies in front of the upper 6 cervical vertebrae and behind the cavities of the nose, mouth and larynx (from above downwards). The cavity of pharynx is divided into 3 parts: Nasopharynx, oropharynx and laryngopharynx."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Its upper end is wide (3.5 cm) and its lower end is narrow (1.5 cm).",
+    "Its anterior wall is deficient because of its communication with the nasal, oral and laryngeal cavities.",
+    "The pharynx is closed posteriorly and on both sides.",
+    "Its posterior wall is related to:",
+    "Upper 6 cervical vertebrae.",
+    "Prevertebral muscles and fascia.",
+    "Retro-pharyngeal space between pharynx and prevertebral fascia. It contains retropharyngeal lymph nodes.",
+    "Its side (lateral wall) is related to:",
+    "Carotid sheath: along the whole length of the pharynx.",
+    "Styloid process and its muscles in the upper part.",
+    "Lobe of thyroid gland in the lower part.",
+    "Wall of pharynx: It consists of 5 layers:",
+    "Mucosa.",
+    "Submucosa.",
+    "Pharyngobasilar fascia.",
+    "Muscular layer.",
+    "Buccopharyngeal fascia."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Buccopharyngeal Fascia",
+   "value": "A deep fascia that covers the outer surface of the constrictor muscles of the pharynx. It is continuous above to cover the outer surface of the buccinator muscle where it is pierced by the parotid duct. It is continuous below with the fascia that covers the outer surface of the oesophagus and laterally with the carotid sheath."
+  },
+  {
+   "t": "kv",
+   "term": "Pharyngobasilar Fascia",
+   "value": "A deep fascia that fills the gap between the base of the skull and the upper border of the superior constrictor muscle.",
+   "items": [
+    "Above it is attached to the base of the skull (basilar part of occipital bone and medial pterygoid plate), pterygomandibular ligament and posterior end of mylohyoid line.",
+    "Above the superior constrictor muscle, it is pierced by the auditory tube, tensor palati, levator palati and ascending palatine artery.",
+    "It fades as it is traced below till the palatine tonsil where it forms its fibrous bed."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Muscles of Pharynx"
+  },
+  {
+   "t": "p",
+   "text": "Constrictor muscles of pharynx"
+  },
+  {
+   "t": "h",
+   "text": "Muscle Inferior Middle constrictor Superior"
+  },
+  {
+   "t": "p",
+   "text": "constrictor constrictor Origin Cricoid and thyroid Hyoid bone and Pterygomandibular cartilages. It has 2 stylohyoid ligament ligament, pterygoid parts: crico- hamulus and pharyngeus and mylohyoid line thyro-pharyngeus Insertion Pharyngeal raphe (fibrous band from pharyngeal tubercle to esophagus) Nerve Cranial accessory through pharyngeal plexus supply Action -They have propulsive action during swallowing."
+  },
+  {
+   "t": "p",
+   "text": "-Crico-pharyngeus is constantly contracted, it relaxes only during swallowing."
+  },
+  {
+   "t": "p",
+   "text": "Gaps in the lateral wall of pharynx:"
+  },
+  {
+   "t": "kv",
+   "term": "Above the superior constrictor muscle there is the 1 gap containing 4",
+   "value": "structures:",
+   "items": [
+    "Ascending palatine artery.",
+    "Levator palati.",
+    "Auditory tube."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "4nd- Tensor palati."
+  },
+  {
+   "t": "kv",
+   "term": "Between superior and middle constrictors there is the 2 gap containing 2",
+   "value": "structures (one muscle and its nerve):",
+   "items": [
+    "Glossopharyngeal nerve."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "6rd- Stylopharyngeus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Between middle and inferior constrictors there is the 3 gap",
+   "value": "containing 2 structures:",
+   "items": [
+    "Internal laryngeal nerve. They pierce the thyrohyoid membrane 8th- Superior laryngeal artery."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Below inferior constrictor muscle there is the 4 gap containing 2 structures",
+   "value": "ascend upwards to enter the pharynx deep to the lower border of the inferior constrictor muscle:",
+   "items": [
+    "Inferior laryngeal artery.",
+    "Recurrent laryngeal nerve (R.L.N.)."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Superior"
+  },
+  {
+   "t": "p",
+   "text": "constricto r muscle Middle constrictor muscle"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Int. laryngeal nerve 8.Sup. laryngeal artery Inferior constrictor muscle",
+    "Inf. Laryngeal artery",
+    "R.L.N."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Longitudinal muscles of pharynx"
+  },
+  {
+   "t": "h",
+   "text": "Muscle Stylopharyngeus Palatopharyngeus Salpingopharyngeus Origin Styloid process Palatine Auditorybtube"
+  },
+  {
+   "t": "p",
+   "text": "aponeurosis Insertion Posterior margins of thyroid cartilages and wall of pharynx."
+  },
+  {
+   "t": "p",
+   "text": "Nerve Glossopharyngeal Cranial accessory through pharyngeal supply nerve plexus Action -They elevate and shorten pharynx during swallowing."
+  },
+  {
+   "t": "h",
+   "text": "The Cavity of Pharynx"
+  },
+  {
+   "t": "p",
+   "text": "It is divided into 3 parts; nasopharynx, oropharynx and laryngopharynx."
+  },
+  {
+   "t": "h",
+   "text": "Nasopharynx"
+  },
+  {
+   "t": "p",
+   "text": "The widest part of pharynx lies behind the nasal cavity and has respiratory function. It extends from the base of skull to the soft palate."
+  },
+  {
+   "t": "kv",
+   "term": "Communications of nasopharynx",
+   "value": "",
+   "items": [
+    "In front: With the nasal cavity via the posterior nasal openings.",
+    "Below: With oropharynx via the pharyngeal isthmus.",
+    "Laterally: With middle ear via the auditory tube (Eustachian tube)."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Boundaries (walls)",
+   "value": "",
+   "items": [
+    "Roof: Body of sphenoid and basilar part of occipital bone.",
+    "Floor: Soft palate.",
+    "Anterior wall: Nasal cavity and soft palate.",
+    "Posterior wall: Lies opposite the anterior arch of atlas vertebra.",
+    "Lateral wall: Shows the following features:",
+    "Opening of Eustachian tube: It lies 1 cm behind the inferior concha.",
+    "Tubal elevation: Bounds the opening of Eustachian tube above and behind.",
+    "Salpingopharyngeal fold: It covers salpingopharyngeus muscle which descends from the tubal elevation downwards.",
+    "Pharyngeal recess: Deep fossa behind the tubal elevation.",
+    "Nasopharyngeal tonsil: A group of lymphoid tissue lies at the junction of the roof and posterior wall of pharynx. After the age of 6-7 years, it starts to involute and degenerate."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Oropharynx"
+  },
+  {
+   "t": "p",
+   "text": "It extends from the soft palate (above) to the upper border of epiglottis (below)."
+  },
+  {
+   "t": "kv",
+   "term": "Communications of Oropharynx",
+   "value": "",
+   "items": [
+    "In front: With the oral cavity.",
+    "Above: With the nasopharynx.",
+    "Below: With the laryngopharynx."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Boundaries (walls)",
+   "value": "",
+   "items": [
+    "Lateral wall: It presents the palatine tonsil which lies in a triangular recess called tonsillar fossa, which is bounded in front by the palatoglossal arch, and behind by the palatopharyngeal arch.",
+    "Anterior wall: Dorsum of the pharyngeal part of the tongue.",
+    "Posterior wall: Lies opposite the 2 and 3 cervical vertebrae (C2-C3)."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Laryngopharynx"
+  },
+  {
+   "t": "p",
+   "text": "It extends from the epiglottis (above) to the lower border of C6 vertebra (below). It opens in front into the cavity of larynx."
+  },
+  {
+   "t": "p",
+   "text": "C2 C3"
+  },
+  {
+   "t": "h",
+   "text": "Palatine Tonsil"
+  },
+  {
+   "t": "p",
+   "text": "It is a mass of lymphatic tissue forming the lateral part of Waldeyer's ring."
+  },
+  {
+   "t": "kv",
+   "term": "Position",
+   "value": "It lies in the tonsillar fossa, between palatoglossal arch (in front) and palatopharyngeal arch (behind) in the lateral wall of the oropharynx."
+  },
+  {
+   "t": "kv",
+   "term": "Relations of palatine tonsil",
+   "value": "Above: Soft palate."
+  },
+  {
+   "t": "kv",
+   "term": "Below",
+   "value": "Dorsum of pharyngeal part of tongue."
+  },
+  {
+   "t": "kv",
+   "term": "In front",
+   "value": "Palatoglossal arch containing palatoglossus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Behind",
+   "value": "Palatopharyngeal arch containing palatopharyngeus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Medially",
+   "value": "Has a free superficial surface containing 12-15 orifices of tonsillar crypts which dip into the tonsil."
+  },
+  {
+   "t": "kv",
+   "term": "Laterally",
+   "value": "The deep surface is covered by fibrous capsule & is related to the pharyngobasilar fascia and superior constrictor muscle forming together the tonsillar bed. Outside the superior constrictor muscle, palatine tonsil is related to the following blood vessels: 1-Ascending palatine artery."
+  },
+  {
+   "t": "p",
+   "text": "2-Facial artery: giving its tonsillar branch. 3-Internal carotid artery lies 1 inch behind and lateral to the tonsil. 4-Paratonsillar vein."
+  },
+  {
+   "t": "kv",
+   "term": "Blood vessels of the tonsil",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Arterial supply",
+   "value": "1-Tonsillar branch of facial artery: It is the main artery supplying the tonsil. It pierces superior constrictor muscle of pharynx to reach and supply the tonsil."
+  },
+  {
+   "t": "p",
+   "text": "2-Dorsal lingual arteries: From the 2 part of lingual artery."
+  },
+  {
+   "t": "p",
+   "text": "3-Ascending pharyngeal artery: From the external carotid artery."
+  },
+  {
+   "t": "p",
+   "text": "4-Ascending palatine artery: From facial artery."
+  },
+  {
+   "t": "p",
+   "text": "5-Lesser palatine arteries: From the greater palatine artery."
+  },
+  {
+   "t": "kv",
+   "term": "Venous drainage",
+   "value": "one or more veins leave the tonsil, traversing the superior constrictor muscle to join the paratonsillar, pharyngeal or facial veins."
+  },
+  {
+   "t": "kv",
+   "term": "Sensory nerves of the tonsil",
+   "value": "1-Lesser palatine nerves: From maxillary nerve (via sphenopalatine ganglion)."
+  },
+  {
+   "t": "p",
+   "text": "2-Glossopharyngeal nerve: Via its tonsillar (palatine) branch."
+  },
+  {
+   "t": "kv",
+   "term": "Lymph drainage of the tonsil",
+   "value": "Mainly into jugulo-digastric lymph node (one of the upper deep cervical lymph nodes)"
+  },
+  {
+   "t": "kv",
+   "term": "Applied anatomy",
+   "value": "inflammation of the tonsil (tonsillitis) that may require surgical removal (tonsillectomy). Paratonsillar vein can be injured causing haemorrhage. Referred pain may radiate to middle ear (common glossopharyngeal nerve supply)."
+  },
+  {
+   "t": "h",
+   "text": "Arteries of Pharynx"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Ascending pharyngeal artery: From external carotid artery.",
+    "Pharyngeal branch of maxillary artery.",
+    "Ascending palatine branch of facial artery."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Nerve Supply of Pharynx"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Motor: Pharyngeal plexus supplies all muscles pharynx except stylopharyngeus by glossopharyneal nerve.",
+    "Sensory:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Nasopharynx is supplied by the pharyngeal branches of the sphenopalatine ganglion.",
+    "Oropharynx is supplied by the pharyngeal branches of the glossopharyngeal nerve.",
+    "Laryngopharynx is supplied by the internal laryngeal nerve."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Waldeyer’s Ring of Lymphoid Tissue"
+  },
+  {
+   "t": "p",
+   "text": "It is an aggregation of lymphoid tissue at the entrance of GIT and respiratory tract. It consist of 4 parts:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Nasopharyngeal tonsil: Lies superiorly at the junction of the roof and posterior wall of nasopharynx.",
+    "Lingual tonsil: Lies inferiorly on the dorsum of the posterior 1/3 of tongue.",
+    "Palatine tonsil: Lies laterally on the lateral wall of oropharynx.",
+    "Tubal tonsil: Lies laterally around the opening of auditory tube in the lateral wall of nasopharynx."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "O"
+  }
+ ]
+}

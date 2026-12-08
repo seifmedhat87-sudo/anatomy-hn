@@ -1,0 +1,587 @@
+{
+ "num": 6,
+ "title": "Submandibular region",
+ "pages": "148-158",
+ "ilos": [
+  "Describe the attachments, nerve supply and relations of the digastric, mylohyoid and hyoglossus muscles.",
+  "Describe the styloid apparatus.",
+  "Describe attachment, nerve supply and action of the extrinsic muscles of tongue.",
+  "Describe the parts, positions, surfaces and relations of the submandibular gland Describe the course, nerves related and the opening of the duct of the submandibular gland"
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "Submandibular Region Digastric & Submental"
+  },
+  {
+   "t": "p",
+   "text": "))Triangles)"
+  },
+  {
+   "t": "kv",
+   "term": "CONTENTS OF SUBMANDIBULAR REGION",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Muscles",
+   "value": "Suprahyoid muscles, styloid muscles except stylopharyngeus & extrinsic muscles of tongue except palatoglossus."
+  },
+  {
+   "t": "kv",
+   "term": "Nerves",
+   "value": "Lingual, hypoglossal and nerve to mylohyoid."
+  },
+  {
+   "t": "kv",
+   "term": "Blood vessels",
+   "value": "Lingual and facial blood vessels."
+  },
+  {
+   "t": "kv",
+   "term": "Glands",
+   "value": "Submandibular and sublingual salivary glands."
+  },
+  {
+   "t": "kv",
+   "term": "Ligaments",
+   "value": "Stylohyoid ligament."
+  },
+  {
+   "t": "kv",
+   "term": "Ganglion",
+   "value": "Submandibular ganglion."
+  },
+  {
+   "t": "kv",
+   "term": "Suprahyoid Muscles (4 muscles",
+   "value": "Geniohyoid, Digastric, Mylohyoid &"
+  },
+  {
+   "t": "h",
+   "text": "Stylohyoid)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Geniohyoid muscle:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "Lower genial tubercle of mandible."
+  },
+  {
+   "t": "kv",
+   "term": "Insertion",
+   "value": "Anterior surface of the body of hyoid bone."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "C1 via hypoglossal nerve."
+  },
+  {
+   "t": "kv",
+   "term": "Action",
+   "value": "elevation of hyoid bone."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Digastric muscle:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It consists of 2 bellies:"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Anterior belly: from digastric fossa of mandible.",
+    "Posterior belly: from digastric fossa (mastoid notch) on the medial surface of mastoid process."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Insertion",
+   "value": "Into intermediate tendon that is connected to hyoid bone by a fibrous loop."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "",
+   "items": [
+    "Anterior belly: Nerve to mylohyoid (from mandibular nerve).",
+    "Posterior belly: Facial nerve."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Action",
+   "value": "",
+   "items": [
+    "Depression of the mandible, when the hyoid bone is fixed.",
+    "Elevation of hyoid bone in swallowing, when the mandible is fixed."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations of digastric muscle",
+   "value": "",
+   "items": [
+    "Relations of borders:",
+    "The upper border is related to posterior auricular artery and stylohyoid muscle.",
+    "Lower border is related to occipital artery (passes backwards) & hypoglossal nerve (passes forwards).",
+    "Relations of anterior belly:",
+    "Superficial: Skin and fascia.",
+    "Deep: Mylohyoid muscle.",
+    "Relations of posterior belly:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Superficial relations Deep relations 3 large blood vessels:"
+  },
+  {
+   "t": "p",
+   "text": "External CA, internal CA and 1 vein: Anterior or common facial internal jugular vein vein 3 small arteries:"
+  },
+  {
+   "t": "p",
+   "text": "Lingual, facial artery and occipital artery"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "3 muscles;"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "1 muscle: Hyoglossus sternomastoid, masseter, medial pterygoid 2 glands:"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Lower end of parotid gland",
+    "Submandibular gland 3 last cranial nerves:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "2 bones: th th th 10 , 11 and 12"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Mastoid process",
+    "Angle of mandible Superficial relations of posterior belly of Deep relations of posterior belly of digastric digastric"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Mylohyoid muscle:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It forms great part of the floor of the mouth, so it is called \"diaphragma oris\"."
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "The whole length of mylohyoid line of the mandible."
+  },
+  {
+   "t": "kv",
+   "term": "Insertion",
+   "value": "",
+   "items": [
+    "Anterior and middle fibers inserted into the mylohyoid raphe.",
+    "Posterior fibers inserted into the body of hyoid bone."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Nerve to mylohyoid from inferior alveolar nerve (mandibular nerve)."
+  },
+  {
+   "t": "kv",
+   "term": "Action",
+   "value": "",
+   "items": [
+    "Elevation of hyoid bone and floor of mouth.",
+    "Depression of mandible when hyoid bone is fixed."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations of Mylohyoid muscle",
+   "value": "Superficial (lower) relations Deep (upper) relations (4 muscles, 2 glands, 2 nerves, 1 ganglion, 1 artery) platysma & deep fascia.",
+   "items": [
+    "Skin & superficial fascia. containing 1. Hyoglossus muscle.",
+    "Structures anterior to hyoglossus;",
+    "Anterior belly of digastric. \u0001 Geniohyoid muscle.",
+    "Superficial part of submandibular gland. \u0001 Genioglossus muscle.",
+    "Facial artery & its submental branch. \u0001 3rd part of lingual artery.",
+    "Nerve to mylohyoid \u0001 Sublingual gland and its blood vessels.",
+    "Submental lymph nodes 3. Structures lateral to hyoglossus:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Superfici \u0001 Styloglossus muscle al \u0001 lingual nerve & submandibular relations ganglion suspended to it."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Deep part and duct of submandibular gland (lingual nerve hooking around submandibular duct)",
+    "Hypoglossal nerve with its vena comittants (Deep vein of tongue)",
+    "Suprahyoid artery."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Mylohyoid muscle - Deep (upper) relations"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Stylohyoid muscle (see styloid apparatus)."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Styloid Apparatus"
+  },
+  {
+   "t": "p",
+   "text": "It consists of styloid process and structures attached to it (3 muscles and 2 ligaments)."
+  },
+  {
+   "t": "h",
+   "text": "Muscle Origin Insertion Nerve supply Action Retraction and"
+  },
+  {
+   "t": "p",
+   "text": "Styloglossus Tip of styloid Whole side of the Hypoglossal nerve elevation of the process tongue tongue"
+  },
+  {
+   "t": "h",
+   "text": "Posterior Junction of the Elevation"
+  },
+  {
+   "t": "p",
+   "text": "Stylohyoid surface of body of hyoid Facial nerve of hyoid styloid bone with its bone in process near greater horn by swallowing the base 2 slips"
+  },
+  {
+   "t": "h",
+   "text": "Medial Elevation of"
+  },
+  {
+   "t": "p",
+   "text": "Stylo- surface of Posterior Glossopharynge thyroid pharynge base of border of al nerve cartilage us styloid thyroid and process cartilage shortening of pharynx in swallowing"
+  },
+  {
+   "t": "kv",
+   "term": "Styloid ligaments",
+   "value": "",
+   "items": [
+    "Stylohyoid ligament:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It extends from the tip of the styloid process to the lesser horn of hyoid bone. It passes deep to hyoglossus."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Stylomandibular ligament:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It extends from the adjacent anterior surface of styloid process near its tip to angle and posterior border of mandible. It is a thickened band of the general investing fascia of the neck. It separates 2 salivary glands; parotid and submandibular."
+  },
+  {
+   "t": "p",
+   "text": "Extrinsic Muscles of the Tongue (4 muscles)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Styloglossus: See styloid apparatus.",
+    "Palatoglossus: See soft palate.",
+    "Genioglossus:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "Upper genial tubercle of mandible."
+  },
+  {
+   "t": "kv",
+   "term": "Insertion",
+   "value": "",
+   "items": [
+    "Upper and middle fibers are inserted into the whole length of the ventral surface of the tongue.",
+    "Lower fibers are inserted into the anterior surface of the upper part of the body of the hyoid bone near the midline."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Hypoglossal nerve (12 cranial nerve)."
+  },
+  {
+   "t": "kv",
+   "term": "Action",
+   "value": "",
+   "items": [
+    "One muscle: Protrudes the tongue to the opposite side.",
+    "Both muscles: Protrude the tongue forwards & depress central part of tongue. They also prevent tongue from falling backwards during sleep as this may obstruct air pathway.",
+    "Hyoglossus:"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "The whole length of the upper surface of the greater horn of hyoid bone and front of body of hyoid."
+  },
+  {
+   "t": "kv",
+   "term": "Insertion",
+   "value": "Posterior 1th/2 of the side of the tongue deep to styloglossus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Hypoglossal nerve (12 cranial nerve)."
+  },
+  {
+   "t": "kv",
+   "term": "Action",
+   "value": "Depression of posterior ½ of the tongue against the floor of the mouth in sucking."
+  },
+  {
+   "t": "kv",
+   "term": "Relations of hyoglossus muscle",
+   "value": "Superficial (lateral) relations Anterior relations (between hyoglossus & (along anterior border, deep to mylohyoid muscle)- mylohyoid muscles)-(see deep (see deep relations of mylohyoid) relations of mylohyoid muscle) Posterior relations (along the posterior Deep (medial) relations border)",
+   "items": [
+    "1 part of lingual artery \u0001 2nd part of lingual artery with its 2",
+    "Middle constrictor muscle of dorsal lingual branches pharynx \u0001 Stylohyoid ligament",
+    "Glossopharyngeal nerve \u0001 Glossopharyngeal nerve",
+    "Stylohyoid ligament and \u0001 Genioglossus-middle constrictor stylopharyngeus muscle muscle of pharynx"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Submandibular Salivary Gland"
+  },
+  {
+   "t": "kv",
+   "term": "It consists of 2 parts",
+   "value": "Superficial and deep."
+  },
+  {
+   "t": "h",
+   "text": "Superficial Part of Submandibular Gland"
+  },
+  {
+   "t": "p",
+   "text": "The main part of the gland which lies below (superficial) the mylohyoid muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Position",
+   "value": "It lies in the submandibular fossa of the mandible, extending from mylohyoid line (above), to overlap intermediate tendon of digastric (below), & from mental foramen (in front) to angle of mandible (behind)."
+  },
+  {
+   "t": "kv",
+   "term": "Surfaces and Relations",
+   "value": "The gland is wedged between body of mandible & mylohyoid muscle."
+  },
+  {
+   "t": "p",
+   "text": "The gland has 3 surfaces (lateral, medial, and inferolateral):"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Lateral surface: It lies in contact with inner surface of body of mandible & has the following relations:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Submandibular fossa of the mandible.",
+    "Insertion of medial pterygoid muscle.",
+    "Facial artery (between the gland and insertion of medial pterygoid)."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Medial surface: It has the following relations:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Mylohyoid muscle with nerve to mylohyoid & submental artery on muscle (in the anterior part).",
+    "Hyoglossus muscle with all structures on its lateral surface (6 structures) (in the intermediate part).",
+    "Styloglossus muscle, stylohyoid ligament and glossopharyngeal nerve (in the posterior part).",
+    "The deep part of the gland and its duct project from this surface. These 2 structures run together between mylohyoid and hyoglossus muscles."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Inferolateral surface: It lies superficially below mandible & has the following relations:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Submandibular lymph nodes.",
+    "Anterior facial vein.",
+    "Cervical branch of facial nerve."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "All these structures are covered by skin, platysma and deep fascia."
+  },
+  {
+   "t": "h",
+   "text": "Deep Part of Subm andibular Gland"
+  },
+  {
+   "t": "h",
+   "text": "Deep Part of Submandibular Gland"
+  },
+  {
+   "t": "p",
+   "text": "It is a thin flat tongue-like process that extends along submandibular duct, deep to mylohyoid, on lateral surface of hyoglossus, with lingual nerve (above) & hypoglossal nerve (below)."
+  },
+  {
+   "t": "p",
+   "text": "It is continuous with superficial part of the gland around posterior border of mylohyoid muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Submandibular Duct",
+   "value": "It arises from the medial surface of the superficial part of the gland; It is 5 cm long. It runs forwards through the deep part of the gland between the mylohyoid and hyoglossus muscles, with the lingual nerve (above) and hypoglossal nerve (below). At the anterior border of hyoglossus, the lingual nerve hooks around the duct (it double crosses the duct). It then continues forwards deep to sublingual gland on genioglossus to open in the floor of mouth in the summit of the sublingual papilla on both sides of the frenulum of the tongue."
+  },
+  {
+   "t": "kv",
+   "term": "Arterial supply",
+   "value": "Glandular branches of facial artery."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "All these"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Parasympathetic: From chorda tympani nerve. fibers pass",
+    "Sympathetic: From sympathetic plexus around through facial artery. submandibula r ganglion",
+    "Sensory: From lingual nerve."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Applied Anatomy",
+   "value": "Stone in the submandibular duct:"
+  },
+  {
+   "t": "p",
+   "text": "It is very common, 50 times more than that of parotid due to its thick and viscid secretions, drainage against gravity and its liability to be blocked by food particle (nucleus for the stone) due to its floor drainage."
+  },
+  {
+   "t": "h",
+   "text": "Sublingual Salivary Gland"
+  },
+  {
+   "t": "p",
+   "text": "It is almond shaped (3 cm long), which lies on genioglossus muscle and raises the mucous membrane of the floor of the mouth forming the sublingual fold. It has 8-12 fine ducts which open in the sublingual fold, but few of them open in the submandibular duct."
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": "",
+   "items": [
+    "Laterally: Sublingual fossa of the mandible (above and in front of mylohyoid line).",
+    "Medially: Genioglossus muscle with submandibular duct and lingual nerve between the gland and the muscle.",
+    "Below: Anterior part of mylohyoid muscle.",
+    "Above: Mucous membrane of mouth forming sublingual fold containing the orifices of the ducts of the gland."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Blood supply",
+   "value": "Sublingual and submental blood vessels."
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "",
+   "items": [
+    "Parasympathetic: From chorda tympani All these fibers pass nerve through the",
+    "Sympathetic: From plexus around lingual artery submandibular",
+    "Sensory: From lingual nerve. ganglion"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Submandibular Ganglion"
+  },
+  {
+   "t": "p",
+   "text": "A small parasympathetic ganglion suspended from lingual nerve."
+  },
+  {
+   "t": "kv",
+   "term": "Roots",
+   "value": "",
+   "items": [
+    "Parasympathetic root: Chorda tympani: it relays in the ganglion and its postganglionic fibers supply the submandibular and sublingual glands via the lingual nerve.",
+    "Sympathetic root: Sympathetic plexus around facial and lingual arteries: They traverse the ganglion without relay to reach and supply the submandibular and sublingual glands.",
+    "Sensory root: Short trunk connecting lingual nerve to the ganglion. It contains sensory fibers which traverse ganglion without relay to reach submandibular & sublingual glands."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "Parasympathetic, sympathetic and sensory fibers to the submandibular and sublingual glands and to their blood vessels."
+  }
+ ]
+}

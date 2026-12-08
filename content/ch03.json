@@ -1,0 +1,249 @@
+{
+ "num": 3,
+ "title": "Root of the neck",
+ "pages": "135-141",
+ "ilos": [
+  "Describe the beginning, termination and branches of subclavian artery.",
+  "Describe the beginning, termination and tributaries of subclavian vein.",
+  "Describe attachments, nerve supply, action & relations of the scalenus anterior.",
+  "Structures present in the root of the neck are:",
+  "Vessels: Subclavian blood vessels & Common carotid arteries.",
+  "Nerves: Trunks of brachial plexus, Sympathetic trunks, Vagus nerves, Phrenic nerves, Recurrent laryngeal nerves.",
+  "Ducts: Thoracic duct on left side & Right lymph trunk on right side.",
+  "Viscera: trachea, oesophageus, apex of lung and cervical pleura.",
+  "Muscles: The lower ends of the scalene muscles."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "Subclavian Artery"
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "The right subclavian artery arises from the brachiocephalic artery behind the right sternoclavicular joint; while the left artery arises from the arch of aorta behind the manubrium sterni. Both arteries enter the neck behind the sternoclavicular joints."
+  },
+  {
+   "t": "kv",
+   "term": "Course",
+   "value": "Each artery has an arched course at the root of the neck. It runs behind scalenus anterior muscle and in front of the apex of lung and cervical pleura."
+  },
+  {
+   "t": "kv",
+   "term": "Parts",
+   "value": "Scalenus anterior muscle divides the artery into 3 parts; 1 (medial), 2 (deep), & 3 (lateral) to the muscle. Each artery ends at outer border of 1 rib to become the axillary artery. Surface anatomy of subclavian artery: It is represented by a convex line, lying one inch above the clavicle and drawn from sternoclavicular joint to mid-point of clavicle."
+  },
+  {
+   "t": "kv",
+   "term": "Relations and branches of subclavian artery",
+   "value": "Anterior (in front) Posterior Branches (behind) 1 part 1. Muscles:",
+   "items": [
+    "Apex of 1. Thyrocervical (medial to Sternomastoid, lung & trunk divides scalenus sternohyoid, sterno- cervical immediately into 3 anterior muscle) thyroid. pleura branches:",
+    "Nerves: vagus & its 2. Supraple transverse cervical, cardiac branches, ural suprascapular & sympathetic branches, membran inferior thyroid ansa subclavia & e. arteries. phrenic nerve (on left 3. Recurrent 2. Vertebral artery. side only). laryngeal 3. Internal"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Vein; internal jugular nerve (on right thoracic vein. side only) artery.",
+    "Thoracic duct (on left side only) 2 part 1. Sternomastoid As (1) and (2) of Costocervical trunk (deep to 2st. Scalenus anterior 1 part divides into deep scalenus muscle with right cervical & superior anterior muscle) phrenic nerve only. intercostal arteries 3 part 1. Skin & fascia of 1. Lower trunk Usually has no (lateral to posterior triangle of brachial branches. It may give scalenus 2. Clavicle plexus. the descending anterior",
+    "Subclavian vein 2. Upper scapular artery which muscle) 4st. External jugular vein surface of replaces the deep 1 rib branch of transverse cervical artery"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Thyrocervical Trunk"
+  },
+  {
+   "t": "p",
+   "text": "It is a short trunk which arises from the 1 part of subclavian artery close to the medial margin of the scalenus anterior muscle. It divides immediately into 3 branches:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Inferior thyroid artery: (See thyroid gland).",
+    "Transverse cervical artery: It passes laterally, in front of the scalenus anterior muscle above the suprascapular artery. It then traverses the posterior triangle and divides into 2 branches (superficial and deep) in relation to levator scapulae muscle. The deep branch descends along the medial border of the scapula to share in the anastomosis around the scapula. The superficial branch gives many branches to the deep surface of trapezius muscle.",
+    "Suprascapular artery: It passes laterally in front of scalenus anterior muscle then it crosses the lower part of posterior triangle, very close to the clavicle, and shares in the anastomosis around the scapula."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Origin & Termination of Subclavian Artery, its Relations to the Clavicle and 1 rib"
+  },
+  {
+   "t": "h",
+   "text": "Branches of Subclavian Artery"
+  },
+  {
+   "t": "p",
+   "text": "Parts & relations of Subclavian Artery Anterior relations of Subclavian"
+  },
+  {
+   "t": "h",
+   "text": "Artery"
+  },
+  {
+   "t": "p",
+   "text": "Posterior relations of Subclavian Artery"
+  },
+  {
+   "t": "h",
+   "text": "Vertebral Artery"
+  },
+  {
+   "t": "p",
+   "text": "It arises from upper & posterior aspects of 1st part of subclavian artery & is divided into 4th parts: 1 part: It extends from subclavian artery to foramen transversarium of 6 cervical vertebra. It lies in inverted V-shaped space medial to scalenus anterior muscle (see vertebral triangle). It lies behind inferior thyroid artery & carotid sheath & in front of inferior cervical sympathetic ganglion, C7nd and C8 nerves."
+  },
+  {
+   "t": "p",
+   "text": "2 part: It ascends in foramina transversaria of upper 6 cervical vertebrae surrounded by plexus of veins and sympathetic plexus of nerves."
+  },
+  {
+   "t": "p",
+   "text": "3th part: lies in suboccipital triangle, grooving upper surface of posterior arch of atlas vertebra. 4 part: It enters the cranial cavity via foramen magnum. The 2 arteries unite at the lower border of the pons forming the basilar artery."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "1- first part has no branches."
+  },
+  {
+   "t": "p",
+   "text": "2-2nd part gives spinal branches to the spinal cord and its meninges."
+  },
+  {
+   "t": "p",
+   "text": "3-3rd part gives muscular branches to the muscles of the suboccipital triangle."
+  },
+  {
+   "t": "p",
+   "text": "4-4th part gives anterior & posterior spinal arteries & posterior inferior cerebellar arteries."
+  },
+  {
+   "t": "p",
+   "text": "Internal Thoracic Artery (in thorax)"
+  },
+  {
+   "t": "h",
+   "text": "Costocervical Trunk"
+  },
+  {
+   "t": "p",
+   "text": "It is a short trunk which arises from the posterior surface of the 2 part of subclavian artery. It passes backwards over the apex of the lung and divides into:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Deep cervical artery: Ascends between muscles of the back of the neck near the midline to anastomose with descending branch of occipital artery & the 3st part of vertebral artery.",
+    "Superior intercostal artery: Descends in front of the neck of the 1 rib and ends by giving upper 2 posterior intercostal arteries."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Subclavian Vein"
+  },
+  {
+   "t": "p",
+   "text": "It begins as a continuation of axillary vein at outer border of 1st rib. It runs medially in a groove on upper surface of 1 rib, in front of scalenus anterior muscle till its medial border where it joins IJV to form brachiocephalic vein. It lies totally behind clavicle & corresponds to 2 & 3 parts of subclavian artery."
+  },
+  {
+   "t": "kv",
+   "term": "Tributaries",
+   "value": "External jugular vein is the only tributary."
+  },
+  {
+   "t": "h",
+   "text": "Parts of Relations of Vertebral Artery Vertebral Artery"
+  },
+  {
+   "t": "h",
+   "text": "Lateral Vertebral Muscles (Scalene Muscles)"
+  },
+  {
+   "t": "h",
+   "text": "Muscle Origin Insertion Nerve Action"
+  },
+  {
+   "t": "p",
+   "text": "supply Scalenus From anterior Into scalene Lower 1- It bends the anterior tubercles of tubercle & cervical neck to muscle transverse adjoining ridge on nerves lateral side."
+  },
+  {
+   "t": "p",
+   "text": "processes of 3rd, upper surface of (C4, 5, 6)."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "It helps in 4st ,5 &6 1 rib. elevation of cervical 1 rib in vertebrae (the forced same origin of inspiration. rectus capitis anterior muscle)."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Scalenus Transverse Upper surface of Lower 6st It bends the medius processes 1 rib between its cervical neck towards muscle of 2-7 cervical tubercle & nerves the same side (The largest vertebrae subclavian artery C.3,4,5,6,7,8 & longest groove scalene muscle) Scalenus Posterior External border & Lower 3nd It bends the posterior tubercles of surface of 2 rib cervical lower part of the muscle (The transverse behind serratus nerves neck towards its smallest & processes of anterior muscle own side deepest muscle) (4,5,6) cervical vertebrae"
+  },
+  {
+   "t": "kv",
+   "term": "Relations of Scalenus Anterior muscle",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Anterior relations",
+   "value": "",
+   "items": [
+    "Three muscles: Sternomastoid, subclavius, and intermediate tendon of omohyoid.",
+    "Three arteries: Transverse cervical, suprascapular & ascending cervical.",
+    "Three veins: Internal jugular vein, anterior jugular vein (terminal part) & subclavian vein (lies near the insertion of the muscle).",
+    "Three other structures:",
+    "Phrenic nerve which crosses the muscle from lateral to medial.",
+    "Deep cervical lymph nodes.",
+    "Clavicle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "B- Posterior relations",
+   "value": "",
+   "items": [
+    "2 part of subclavian artery.",
+    "Roots of brachial plexus.",
+    "Scalenus medius muscle."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "C- Medial relations",
+   "value": "Longus colli muscle that forms with scalenus anterior muscle an inverted V-shaped space called vertebral triangle, which contains the following structures:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "1 part of subclavian artery with its branches (vertebral, thyrocervical & internal thoracic).",
+    "Vertebral artery ascends to enter foramen transversarium of C6 vertebra (at apex of the V-shaped space).",
+    "Inferior thyroid artery crosses the space from lateral to medial near its apex, over the vertebral artery.",
+    "Common carotid artery.",
+    "Sympathetic trunk & its inferior cervical ganglion; posteromedial to vertebral artery.",
+    "7th and 8th cervical nerves.",
+    "Thoracic duct on the left side only."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "D- Lateral relations",
+   "value": "Third part of subclavian artery and trunks of brachial plexus."
+  },
+  {
+   "t": "h",
+   "text": "Scalene Muscles Scalenus Anterior Muscle Relations of Scalenus"
+  },
+  {
+   "t": "h",
+   "text": "Anterior Muscle Scalenus Anterior Muscle"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The neck in 3D · Anatomy head &amp; neck</title>
+<meta name="description" content="A rotatable 3D model of the neck built from BodyParts3D: bones, muscles, vessels and airway, with touch rotation and pinch zoom.">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+<a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5.4" rx="6.2" ry="2.4"/><ellipse cx="12" cy="11.4" rx="6.2" ry="2.4"/><path d="M5.8 17.4c0 1.3 2.8 2.4 6.2 2.4s6.2-1.1 6.2-2.4"/><path d="M5.8 5.4v12M18.2 5.4v12"/></svg></span><span>Anatomy<small>Head &amp; neck</small></span></a>
+<button class="burger" aria-label="Menu" onclick="document.querySelector('.top nav').classList.toggle('open')">Menu</button>
+<nav><a href="index.html">Chapters</a><a href="bank.html">Question bank</a><a href="search.html">Search</a><a href="glossary.html">Glossary</a><a href="model.html" class="on">3D model</a></nav>
+</div></header>
+<main class="wrap modelpage">
+<div class="kicker"><span class="dash"></span><span class="mono">3D · BodyParts3D</span></div>
+<h1>The neck in three dimensions</h1>
+<p class="lede">A model you can turn: the cervical spine and mandible, the sternocleidomastoid and the scalenes that bound the triangles, the digastric, the carotid and vertebral arteries, the internal jugular vein and the trachea. It is here for orientation, the part a flat page cannot give you. It is not a substitute for an atlas or for the dissection room.</p>
+<div class="viewer-card">
+<div id="viewer" class="viewer">
+<canvas id="gl" aria-label="Rotatable 3D model of the neck"></canvas>
+<img id="still" src="assets/img/neck-still.webp" width="900" height="851" alt="Still view of the neck model: cervical spine and mandible in bone colour, sternocleidomastoid and the scalenes in red, the carotid and vertebral arteries, and the trachea.">
+<span class="vhint">Drag to rotate · pinch to zoom</span>
+</div>
+<div class="vbar"><p id="vstatus" class="vstatus">Loading the model…</p><button id="reset" class="btn btn-ghost btn-sm" type="button">Reset view</button></div>
+</div>
+<div class="key3d">
+<div><i class="sw sw-bone"></i>Bone</div>
+<div><i class="sw sw-muscle"></i>Muscle</div>
+<div><i class="sw sw-artery"></i>Artery</div>
+<div><i class="sw sw-vein"></i>Vein</div>
+<div><i class="sw sw-air"></i>Airway</div>
+</div>
+<section class="msec">
+<h2>What is in the model</h2>
+<div class="mcols">
+<div><h3>Bone</h3><p>Mandible, hyoid, atlas, axis, and the third to the seventh cervical vertebrae, each kept where it sits in the whole-body model.</p></div>
+<div><h3>Muscle</h3><p>Sternocleidomastoid, scalenus anterior, scalenus medius and digastric, each modelled on both sides. These are the muscles that bound and fill the triangles: sternocleidomastoid between the anterior and posterior triangles, the scalenes behind it with the plexus between them, the digastric under the jaw.</p></div>
+<div><h3>Vessels and airway</h3><p>The common and internal carotid arteries, the vertebral arteries and the right internal jugular vein; the trachea.</p></div>
+</div>
+<p class="mnote">25 parts in one file. The platysma and the trapezius are left out on purpose: both are broad sheets that would cover the triangles the model is here to show. Turn it to see that the carotid sheath contents lie between sternocleidomastoid and the trachea, and how far back the vertebral artery sits compared with the common carotid.</p>
+</section>
+<section class="msec">
+<h2>Where the model comes from</h2>
+<p>BodyParts3D, the whole-body 3D model published by the Database Center for Life Science (DBCLS), Japan, under <strong>CC Attribution 4.0 International</strong>. I took the 25 parts listed above out of the full-body model, kept their positions relative to each other, scaled millimetres to metres, coloured them by tissue and exported one 1.4 MB file. The shapes are as published. The licence requires the credit, which is in the footer of every page and repeated here: <em>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.</em></p>
+<p class="mnote">If your browser cannot draw WebGL, the page shows a still of the same model instead of the viewer, and says so.</p>
+</section>
+</main>
+<script type="module" src="assets/js/model.js"></script>
+<footer class="site"><div class="wrap">
+<span>Built from the head and neck handout. Wording kept as the handout has it; explanations and questions are written for revision.</span>
+<span class="mono">ANATOMY · HEAD &amp; NECK</span></div>
+<div class="wrap foot-fine"><span>3D model: BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International.</span></div></footer>
+<script src="assets/js/app.js"></script>
+</body></html>

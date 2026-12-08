@@ -1,0 +1,495 @@
+{
+ "num": 9,
+ "title": "Cranial nerves",
+ "pages": "171-182",
+ "ilos": [
+  "Describe the origin, parts, course and branches of facial nerve.",
+  "Describe the clinical picture of the effect of injury of the facial nerve.",
+  "Describe origin, course & branches of glossopharyngeal, vagus, accessory & hypoglossal nerves.",
+  "Describe the effect of the injury of hypoglossal nerve.",
+  "Describe the cervical part of sympathetic chain, the position of its ganglia and their branches.",
+  "th Facial Nerve (7 cranial nerve)"
+ ],
+ "blocks": [
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It is a mixed nerve arising from 3 nuclei:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Motor nucleus: In pons.",
+    "Parasympathetic nucleus: Superior salivary nucleus in pons.",
+    "Sensory nucleus: Solitary nucleus in medulla."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Components of facial nerve",
+   "value": "It is formed of 2 parts:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Motor part: Arises from the motor nucleus.",
+    "Sensory and parasympathetic parts (Nervus intermedius): It arises from the parasympathetic and sensory nuclei."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Course",
+   "value": "The facial nerve arises from pons, passes laterally to enter internal auditory meatus, then enters facial canal, which is directed laterally in the inner ear. It then passes backwards in the medial wall & downwards in the posterior wall of middle ear & it finally leaves facial canal via stylomastoid foramen."
+  },
+  {
+   "t": "kv",
+   "term": "Outside the skull",
+   "value": "Facial nerve curves around the styloid process to enter the posteromedial surface of parotid gland, passes transversely superficial to retromandibular vein & ECA. It finally divides into 5 terminal branches (T-Z-B- M-C) (See nerve supply of the face)."
+  },
+  {
+   "t": "kv",
+   "term": "Branches of Facial Nerve",
+   "value": "(10 branches)"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Inside the petrous bone: It gives 3 branches:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nerve to stapedius, greater superficial petrosal and chorda tympani nerves."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Just outside the skull as it emerges from stylomastoid foramen: It gives:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Posterior auricular nerve supplies the occipital belly of occipitofrontalis muscle.",
+    "Branch supplying to muscle stylohyoid and posterior belly of digastric muscles."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "In the face (inside parotid gland): It gives 5 terminal branches:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Temporal (T) – Zygomatic (Z) – Buccal (B) – Mandibular (M) and Cervical (C): they supply all muscles of face, scalp and platysma in the neck."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Nervus Intermedius: (sensory & parasympathetic parts of facial nerve). It has 2 branches: a-Greater superficial petrosal nerve (see Anatomy of Head) b-Chorda tympani: It arises from facial nerve in the vertical part of facial canal, 6mm above stylomastoid foramen. It passes forwards through substance of the tympanic membrane & leaves middle ear through petro- tympanic fissure. It enters the infratemporal fossa & joins lingual nerve at acute angle deep to lateral pterygoid muscle & distributes with its branches."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Taste fibers to the anterior 2/3 of tongue.",
+    "Parasympathetic secretomotor fibers relay in the submandibular ganglion then the postganglionic fibers supply 2 glands: submandibular and sublingual glands."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Styloid process"
+  },
+  {
+   "t": "kv",
+   "term": "Bell's palsy",
+   "value": "It is lower motor neuron lesion of the facial nerve which occurs spontaneously or without clear cause."
+  },
+  {
+   "t": "kv",
+   "term": "It is characterized by",
+   "value": "",
+   "items": [
+    "Paralysis of the facial muscles of expression of the affected side leading to:",
+    "Drippling of saliva from the angle of the mouth in the affected side.",
+    "Accumulation of food in the vestibule of mouth in the affected side.",
+    "The patient cannot close his eye in the affected side (the eyes remain open even during sleep).",
+    "Deviation of the angle of the mouth to the opposite side (healthy side).",
+    "Decrease lacrimation in the eye of the affected side which is controlled by the neurons of greater superficial petrosal nerve.",
+    "Hyperacusis (decreased tolerance of loud noise in the ear of the affected side due to paralysis of stapedius muscle."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "In many cases of Bell's palsy spontaneous full recovery of the case takes place after few weeks."
+  },
+  {
+   "t": "p",
+   "text": "Glossopharyngeal Nerve (9 cranial nerve)"
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "From the medulla by 4 nuclei; motor (nucleus ambiguus), parasympathetic (inferior salivary), and two sensory nuclei: Taste (nucleus solitaries) and general sensation (spinal nucleus of trigeminal)."
+  },
+  {
+   "t": "kv",
+   "term": "Course",
+   "value": "It leaves the skull through jugular foramen, descends vertically in the upper part of carotid sheath between ICA and IJV deep to the styloid process, then it leaves the carotid sheath curving forwards with the stylopharyngeus muscle between ICA and ECA. The nerve enters the pharynx in the 2 gap between superior and middle constrictor muscles of pharynx, then it passes deep to hyoglossus muscle and divides into its branches. The upper part of the nerve carries superior and inferior ganglia."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Motor branch: For one muscle only (stylopharyngeus muscle).",
+    "Tympanic branch: It is a parasympathetic and sensory nerve. It enters the tympanic cavity, uniting with the caroticotympanic sympathetic nerves to form the tympanic plexus. It supplies the mucosa of middle ear, auditory tube, mastoid antrum and parotid gland via the lesser superficial petrosal nerve. (Page 18 Anatomy of Head)",
+    "Sensory branches:",
+    "Tonsillar branches: For palatine tonsil and soft palate.",
+    "Lingual branches: For the general sensation and taste of posterior 1/3 of tongue. One of these branches supplies the vallate papillae and the mucosa near the sulcus terminalis.",
+    "Pharyngeal branches: They are 2-3 branches to share in pharyngeal plexus formation.",
+    "Carotid branches: Supply the carotid sinus and carotid body."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Applied anatomy",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Injury of glossopharyngeal nerve",
+   "value": "",
+   "items": [
+    "Loss of taste sensation in the posterior 1/3 of tongue.",
+    "Absence of Gag reflex (affected side)"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Superior &"
+  },
+  {
+   "t": "p",
+   "text": "inferior ganglia Middle constrictor muscle Vagus Nerve (10 cranial nerve)"
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "From medulla oblongata by 4 nuclei:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Motor: Nucleus ambiguus.",
+    "Parasympathetic: Dorsal nucleus of vagus.",
+    "Sensory nucleus: Nucleus solitarius.",
+    "Sensory nucleus: Spinal nucleus of trigeminal."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Course",
+   "value": "From the medulla, it passes through jugular foramen; descends in the neck inside carotid sheath between IJV & ICA, then between IJV & CCA, crosses in front of 1 part of subclavian artery to enter the thorax. It has 2 ganglia; superior ganglion inside jugular foramen and inferior ganglion inside carotid sheath."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Two branches from superior ganglion inside jugular foramen:",
+    "Meningeal branch for the dura of posterior cranial fossa.",
+    "Auricular branch for external auditory meatus and ear drum.",
+    "Two cardiac branches (superior and inferior): They end in cardiac plexuses to the heart.",
+    "Pharyngeal branch:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "It arises from inferior ganglion of vagus, passes between ECA & ICA to share in the pharyngeal plexus."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Laryngeal branches:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Superior laryngeal nerve: From the inferior ganglion of vagus, passes deep to both ECA and ICA and divides into two branches:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Internal laryngeal nerve (sensory): It pierces thyrohyoid membrane; it supplies mucosa of larynx above the vocal cords and epiglottis."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "External laryngeal nerve (motor): It accompanies superior thyroid artery to reach and supply cricothyroid muscle. It gives a twig to inferior constrictor muscle of pharynx."
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Recurrent laryngeal nerve (RLN):"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The right nerve arises from right vagus in the root of neck, hooking around the subclavian artery, the left nerve arises from left vagus in the thorax hooking around the arch of aorta. Both nerves ascend between trachea and oesophagus, to enter the larynx deep to the lower border of inferior constrictor muscle of pharynx. At the lower border of thyroid gland the RLN ascends within the branches of inferior thyroid artery."
+  },
+  {
+   "t": "kv",
+   "term": "Branches of RLN",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Motor",
+   "value": "For all muscles of larynx except one muscle (cricothyroid). It gives a twig to inferior constrictor muscle of pharynx."
+  },
+  {
+   "t": "kv",
+   "term": "Sensory",
+   "value": "For mucosa of larynx below the vocal cords."
+  },
+  {
+   "t": "p",
+   "text": "Branches for trachea, oesophagus and heart."
+  },
+  {
+   "t": "h",
+   "text": "Laryngeal Nerves"
+  },
+  {
+   "t": "kv",
+   "term": "Applied Anatomy",
+   "value": "",
+   "items": [
+    "Injury of vagus nerve leads to tachycardia and cardiac arrhythmia.",
+    "Injury of pharyngeal branch leads to dysphagia & deviation of the soft palate (uvula) to opposite side.",
+    "Injury of laryngeal nerves:"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "A- Injury of the external laryngeal nerve: leads to paralysis of the cricothyroid muscle which leads to weakness, low pitched and mild hoarseness of voice."
+  },
+  {
+   "t": "p",
+   "text": "B- Injury of recurrent laryngeal nerves (RLN):"
+  },
+  {
+   "t": "kv",
+   "term": "Unilateral RLN injury",
+   "value": "It is common on the left side and leads to hoarse breathy voice."
+  },
+  {
+   "t": "kv",
+   "term": "Bilateral RLN injury",
+   "value": "It may be partial or complete."
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Partial bilateral RLN injuries: leading to adduction of the vocal cords leading to dyspnea and stridor.",
+    "Complete bilateral RLN injuries: the vocal cords will be midway between abduction and adduction leading to aphonia"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Pharyngeal Plexus"
+  },
+  {
+   "t": "p",
+   "text": "A plexus of nerves that lies on the middle constrictor muscle of pharynx. It consists of three parts (motor, sensory and sympathetic):"
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Motor part: Pharyngeal branch of vagus.",
+    "Sensory part: Pharyngeal branch of glossopharyngeal.",
+    "Sympathetic part: Pharyngeal branch of superior cervical sympathetic ganglion."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Motor to all muscles of pharynx except stylopharyngeus (by glossopharyngeal nerve).",
+    "Motor to all muscles of palate except tensor palati (by nerve to medial pterygoid).",
+    "Sensory to mucosa of oropharynx."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Accessory Nerve (11 cranial nerve)"
+  },
+  {
+   "t": "kv",
+   "term": "Two Roots",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "A- Spinal root",
+   "value": "It arises from upper 5-6 segments of spinal cord. It ascends to enter the cranial cavity through foramen magnum, then it curves laterally, leaving the skull via jugular foramen to enter the neck. It descends between ICA and IJV deep to styloid process. Then it passes backwards crosses IJV, deep to posterior belly of digastric muscle. It pierces the sternomastoid muscle at the junction of its upper and middle 1/3 to reach the posterior triangle of neck about the middle of the posterior border of the muscle. It crosses the triangle within the deep fascia of its roof and leaves the triangle deep to trapezius muscle, about 5 cm above the clavicle. It supplies 2 muscles (sternomastoid and trapezius)."
+  },
+  {
+   "t": "kv",
+   "term": "B- Cranial root",
+   "value": "It arises from medulla oblongata from the lower part of nucleus ambiguus. It leaves the skull via jugular foramen where it joins the vagus nerve and distributes with its pharyngeal and laryngeal branches to supply:",
+   "items": [
+    "Muscles of larynx.",
+    "Muscles of pharynx except stylopharyngeus.",
+    "Muscles of palate except tensor palati.",
+    "The 2 roots join each other in the jugular foramen and they separate below it."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Applied anatomy",
+   "value": "Injury of spinal part of accessory nerve: It is injured usually by superficial cut wound or by lymph node biopsy leads to weakness and atrophy of sternomastoid and trapezius muscles. Hypoglossal Nerve (12 cranial nerve) It arises from medulla from the hypoglossal nucleus & leaves the skull via hypoglossal canal. It descends deep to posterior belly of digastric to enter carotid triangle where it lies between IJV & ICA, then it curves forwards crossing 3 arteries; ICA, ECA & the loop of lingual artery. Then, it passes upwards deep to digastric muscle to enter the digastric triangle where it lies on the lateral surface of hyoglossus muscle below submandibular duct & deep part of submandibular gland. It finally divides into many branches on the surface of genioglossus muscle. Just below skull it is joined by a branch from C1 which distributes with some of its branches."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Four branches: From the hypoglossal nerve itself to the following muscles:",
+    "Hyoglossus.",
+    "Styloglossus.",
+    "Genioglossus.",
+    "Intrinsic muscles of tongue.",
+    "Four branches from C1:",
+    "Meningeal branch (to dura mater).",
+    "Descendens hypoglossi (shares in formation of ansa cervicalis).",
+    "Branch to thyrohyoid.",
+    "Branch to geniohyoid."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "So it is a purely motor nerve which supplies all intrinsic and extrinsic muscles of the tongue except the palatoglossus muscle."
+  },
+  {
+   "t": "kv",
+   "term": "Applied anatomy",
+   "value": "Injury of hypoglossal nerve characterized by:",
+   "items": [
+    "Hemiatrophy of the affected side of the tongue.",
+    "On protrusion of the tongue, it deviates towards the affected side."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Ansa Cervicalis"
+  },
+  {
+   "t": "p",
+   "text": "A nervous loop embedded in the anterior wall of carotid sheath & consists of 2 roots:"
+  },
+  {
+   "t": "kv",
+   "term": "A- Superior root (descendens hypoglossi)",
+   "value": "It is a branch from C1 which joins the hypoglossal nerve then descends in front of ICA and CCA in the anterior wall of carotid sheath."
+  },
+  {
+   "t": "kv",
+   "term": "B- Inferior root (descendens cervicalis)",
+   "value": "It arises from C2 and C3 and descends to join the superior root."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "It supplies 3 infrahyoid muscles as follow:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Sternohyoid.",
+    "Sternothyroid.",
+    "Inferior belly of omohyoid."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "All these muscles are supplied by branches from the ansa cervicalis itself. The superior belly of omohyoid is supplied by separate branch from the superior root of the ansa."
+  },
+  {
+   "t": "p",
+   "text": "Hypoglossal Nerve (Nerve XII) &"
+  },
+  {
+   "t": "h",
+   "text": "Ansa Cervicalis Lower 4 Cranial Nerve and Ansa Cervicalis"
+  },
+  {
+   "t": "h",
+   "text": "Hypoglossal Nerve & Ansa Cervicalis"
+  },
+  {
+   "t": "h",
+   "text": "Cervical Part of Sympathetic Trunk"
+  },
+  {
+   "t": "p",
+   "text": "Ganglionated nerve trunk embedded in the posterior wall of carotid sheath & carries 3 ganglia. It lies behind CCA & ICA and in front of inferior thyroid artery, prevertebral muscles, fascia and transverse processes of cervical vertebrae."
+  },
+  {
+   "t": "p",
+   "text": "Superior ganglion Middle ganglion Inferior ganglion Position Lies in front of Lies in front of the Lies in front of transverse transverse process transverse process of processes of C2 & of C6 vertebra, & C7 vertebra behind C3st vertebrae & inferior thyroid vertebral artery (single behind ICA (2-3cm artery (the smallest or fused with 1 long) ganglion) thoracic ganglion) Branches 1. Cardiac branch to 1. Cardiac branch to 1. Cardiac branch to the heart heart heart"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Vascular 2. Vascular 2. Vascular branches branches branches forming forming plexus forming plexus plexus around around vertebral and around ECA & inferior thyroid subclavian arteries ICA artery 3. Communicating",
+    "Communicating 3. Communicating branches to C7 & C8 branches to upper branches to C5 nerves."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "4 cervical & lower 4 & C6 nerves 4. Branch forming cranial nerves 4. Visceral ansa subclavia"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Visceral branches to with a branch branches: trachea & coming from middle pharyngeal oesophagus ganglion. branch to pharyngeal plexus"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Branch"
+  },
+  {
+   "t": "p",
+   "text": "C.C.A."
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "num": 7,
+ "title": "Thyroid gland and trachea",
+ "pages": "159-163",
+ "ilos": [
+  "Describe the position, blood supply of the thyroid gland.",
+  "Describe the nerves which related to the thyroid arteries."
+ ],
+ "blocks": [
+  {
+   "t": "h",
+   "text": "The Thyroid Gland"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "It is a dark red endocrine gland that lies in the lower part of the front of the neck.",
+    "It consists of 2 pyramidal-shaped lobes connected by an intermediate band called isthmus, which lies over the 2 , 3 , and 4 tracheal rings.",
+    "Each lobe of the gland extends from the oblique line of thyroid cartilage (apex of the lobe) till the 5 or 6 tracheal rings (base of the lobe)."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations of Thyroid Gland",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Relations of isthmus",
+   "value": "It is about 1.25cm in breadth connecting lower parts of both lobes."
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Deep relations: 2 , 3 , and 4 tracheal rings.",
+    "Superficial relations: Skin, fascia, anterior jugular veins, sternohyoid muscle.",
+    "At the upper border: The vascular anastomosis between the 2 superior thyroid arteries.",
+    "At the lower border:",
+    "The beginning of inferior thyroid veins.",
+    "The termination of thyroidea ima artery."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations of the Thyroid lobe",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Each lobe has 3 surfaces",
+   "value": "Anterolateral surface Posterior surface",
+   "items": [
+    "Skin, superficial fascia, platysma \u0001 Medial part of carotid sheath",
+    "Investing fascia of the neck \u0001 Inferior thyroid artery",
+    "Sternomastoid \u0001 Parathyroid glands",
+    "Infrahyoid muscles except thyrohyoid (superior and inferior)",
+    "Pretracheal fascia \u0001 Prevertebral muscles and fascia"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Relations of Medial surface",
+   "value": "",
+   "items": [
+    "Above: Larynx, pharynx and external laryngeal nerve",
+    "Below: Trachea, oesophagus, with recurrent laryngeal nerve in between"
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Blood Supply of the Thyroid Gland",
+   "value": ""
+  },
+  {
+   "t": "h",
+   "text": "Arteries Veins"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Superior thyroid artery: From 1. Superior thyroid vein: From the external carotid artery apex of the gland to end in",
+    "Inferior thyroid artery: internal jugular vein From thyrocervical trunk of 2st. Middle thyroid vein: It is a very 1 part of subclavian short vein which arises from artery each lobe to end in internal",
+    "Thyroidea ima artery: From arch jugular vein of aorta to supply isthmus (it may 3. Inferior thyroid vein: From the be absent) isthmus, descends to end in brachiocephalic vein Lymphatic drainage of the Thyroid gland:"
+   ]
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Prelaryngeal lymph nodes. b-Pretracheal lymph nodes. c-Paratracheal lymph nodes. d-Deep cervical lymph nodes."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Nerve supply",
+   "value": "Sympathetic supply: Reaches the gland around the superior and inferior thyroid arteries from the superior and middle and inferior cervical sympathetic ganglia."
+  },
+  {
+   "t": "p",
+   "text": "Pyramidal lobe of thyroid gland (often absent or small)"
+  },
+  {
+   "t": "kv",
+   "term": "Superior thyroid artery",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It arises from the anterior aspect of external carotid artery below the tip of the greater horn of the hyoid bone."
+  },
+  {
+   "t": "kv",
+   "term": "Course & termination",
+   "value": "It descends downwards & forwards, deep into infrahyoid muscles, towards the apex of the gland where it divides into terminal anterior & posterior branches."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "supply the apex, upper 1/3 of each lobe & upper 1/2 of isthmus."
+  },
+  {
+   "t": "ul",
+   "lvl": 2,
+   "items": [
+    "Infrahyoid artery: It runs along the lower border of the hyoid bone anastomosing with the opposite artery.",
+    "Superior laryngeal artery: It pierces the thyrohyoid membrane with internal laryngeal nerve to supply larynx.",
+    "Muscular branches: To sternomastoid and cricothyroid muscles.",
+    "Glandular branches (anterior and posterior): Supply the upper 1/3 of each lobe and upper 1/2 of isthmus."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Inferior thyroid artery",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Origin",
+   "value": "It arises from the thyrocervical trunk of the 1 part of subclavian artery."
+  },
+  {
+   "t": "kv",
+   "term": "Course & termination",
+   "value": "It ascends along medial border of scalenus anterior till the transverse process of C6 vertebra. Then it curves medially in front of vertebral artery & behind the carotid sheath to reach the posterior surface of the thyroid gland. Finally, it descends to reach the inferior pole of the gland where it comes into direct relation with recurrent laryngeal nerve."
+  },
+  {
+   "t": "kv",
+   "term": "Branches",
+   "value": "",
+   "items": [
+    "Ascending cervical artery (in front of scalenus anterior).",
+    "Inferior laryngeal artery.",
+    "Tracheal and esophageal arteries.",
+    "Glandular branches: supply the base and posterior surface of the gland together with parathyroid glands (it supplies the lower 2/3 of each lobe and lower 1/2 of isthmus)."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nerves which are closely related to the superior and inferior thyroid arteries:"
+  },
+  {
+   "t": "ul",
+   "lvl": 1,
+   "items": [
+    "Superior thyroid artery: It is closely related to external laryngeal nerve",
+    "Inferior thyroid artery: It is closely related to recurrent laryngeal nerve Applied Anatomy:",
+    "Enlargement of thyroid gland is called goiter. It may extend inside the thoracic cavity (retrosternal goiter)",
+    "During thyroidectomy, manipulation of each artery may affect the related nerve that may lead to hoarseness of voice or stridor according to the degree of injury.",
+    "During thyroidectomy, removal of parathyroid glands may lead to hypocalcemia and tetany."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Cervical Part of Trachea"
+  },
+  {
+   "t": "p",
+   "text": "It begins at the level of C6 vertebra (lower border of cricoid cartilage) and ends inside the thorax at the level of lower border of T4 vertebra."
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": ""
+  },
+  {
+   "t": "kv",
+   "term": "Anteriorly",
+   "value": "",
+   "items": [
+    "Skin and fascia.",
+    "Muscles: Sternohyoid and sternothyroid.",
+    "The thyroid gland covers 2 , 3 and 4 tracheal rings.",
+    "Blood vessels: thyroidea ima artery, inferior thyroid veins, jugular arch and anastomosis between both superior thyroid arteries.",
+    "Lymph nodes: pretracheal."
+   ]
+  },
+  {
+   "t": "kv",
+   "term": "Posteriorly",
+   "value": "Oesophagus and recurrent laryngeal nerves."
+  },
+  {
+   "t": "kv",
+   "term": "On each side",
+   "value": "",
+   "items": [
+    "Lobe of thyroid gland.",
+    "Common carotid artery.",
+    "Inferior thyroid artery."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Cervical Part of Oesophagus"
+  },
+  {
+   "t": "p",
+   "text": "It begins at the level of C6 vertebra (lower border of cricoid cartilage) and ends in the cardiac orifice of the stomach in the abdomen one inch to the left of the median plane opposite the 11 thoracic vertebra."
+  },
+  {
+   "t": "kv",
+   "term": "Relations",
+   "value": "",
+   "items": [
+    "Anteriorly: Trachea-recurrent laryngeal nerve.",
+    "Posteriorly: Cervical vertebra, longus colli muscle, prevertebral, fascia.",
+    "Laterally (on each side): Common carotid artery-thyroid gland."
+   ]
+  }
+ ]
+}
